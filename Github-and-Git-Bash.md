@@ -7,7 +7,7 @@ Once Git Bash is installed, the following commands will set up your Git:
 * `$ git config --global user.email "your_email@example.com"`
 * `$ git config --global color.ui true`
 
-Generating the SSH Keys is the next step to successfully use Github. **Remember**: Public keys are the keys that are public and can be shared while Private keys remain private and should never be shared. 
+Generating the SSH Keys is the next step to successfully use Github. Complete the keys as prompted in the Git Bash window. **Remember**: Public keys are the keys that are public and can be shared while Private keys remain private and should never be shared. 
 
 * `$ ssh-keygen -t rsa -C "your_email@example.com"`
 
