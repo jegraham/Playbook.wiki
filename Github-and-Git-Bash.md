@@ -22,6 +22,8 @@ Once the key is generated you can find it within the file directory you created 
 
 * `$ ssh -T git@github.com`
 
+7. The command should produce something like this as a response if successful. 
+* `Hi username! You've successfully authenticated, but Github does not provide shell access`.
 
 
 
