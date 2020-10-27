@@ -21,7 +21,7 @@ Now you will need to add the Private Key:
 
 2. Add the private key command, you may need to adjust the file location and add the name of the key file 
 
-* '$ ssh-add ~/.ssh/id_rsa'
+* `$ ssh-add ~/.ssh/id_rsa`
 
 ## How to Add SSH Keys
 Once the key is generated you can find it within the file directory you created it on your local machine. You can now add it to Github: 
