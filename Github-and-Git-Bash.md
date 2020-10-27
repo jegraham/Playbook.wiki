@@ -60,6 +60,7 @@ Once the key is generated you can find it within the file directory you created 
 * `git init`
 * `git add .`
 * `git commit`
+* 'git status'
 
 3. 
 
