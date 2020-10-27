@@ -1,8 +1,31 @@
-Git Bash Download - https://git-scm.com/download/win
+Create a Github Account if you have not already: [Here](https://github.com/)
+Git Bash Download - [Download Here](https://git-scm.com/download/win)
 
-Once installed it may be best to run the following commands: 
+Once Git Bash is installed, the following commands will set up your Git:
+
+* `$ git config --global user.name "Your name here"`
+* `$ git config --global user.email "your_email@example.com"`
+* `$ git config --global color.ui true`
+
+Generating the SSH Keys is the next step to successfully use Github. **Remember**: Public keys are the keys that are public and can be shared while Private keys remain private and should never be shared. 
+
+* `$ ssh-keygen -t rsa -C "your_email@example.com"`
+
+Once the key is generated you can find it within the file directory you created it on your local machine. You can now add it to Github: 
+
+1. Sign in to your Github if you have not already.
+2. Go to your **Account Settings** (upper right corner of the screen).
+3. Select **SSH Keys** on the left toolbar.
+4. Select **Add SSH Key** on the upper right of the screen. 
+5. Label your key accordingly and paste your public key in the space below the label. The public key will start with ssh or ecdsa, while the private key will start with a ------Begin Certificate---. 
+6. To test if your add of the key was successful, you may run the following command in Git Bash 
+
+* `$ ssh -T git@github.com`
 
 
-`$ git config --global user.name "Your name here"'
-'$ git config --global user.email "your_email@example.com"'
-'$ git config --global color.ui true'
+
+
+
+
+
+
