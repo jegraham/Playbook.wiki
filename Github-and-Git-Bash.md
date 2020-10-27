@@ -30,7 +30,8 @@ Once the key is generated you can find it within the file directory you created 
 2. Go to your **Account Settings** (upper right corner of the screen).
 3. Select **SSH Keys** on the left toolbar.
 4. Select **Add SSH Key** on the upper right of the screen. 
-5. Label your key accordingly and paste your public key in the space below the label. The public key will start with ssh or ecdsa, while the private key will start with a ------Begin Certificate---. 
+5. Label your key accordingly and paste your public key in the space below the label. 
+> The public key will start with ssh or ecdsa, while the private key will start with a ------Begin Certificate---. 
 6. To test if your add of the key was successful, you may run the following command in Git Bash 
 
 * `$ ssh -T git@github.com`
@@ -39,6 +40,9 @@ Once the key is generated you can find it within the file directory you created 
 * `Hi username! You've successfully authenticated, but Github does not provide shell access`.
 
 # GIT Bash Commands Cheat Sheet 
+
+## Changing Repositories
+
 
 
 
