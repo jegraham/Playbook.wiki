@@ -15,11 +15,11 @@ Generating the SSH Keys is the next step to successfully use Github. Complete th
 * `$ ssh-keygen -t rsa -C "your_email@example.com"`
 
 Now you will need to add the Private Key: 
- 1. Start the ssh-agent and you will receive a pid number if successful: 
+ 1. Start the ssh-agent and you will receive a PID number if successful: 
 
 * `$ eval $(ssh-agent -s)`
 
-2. Add the private key command, you may need to adjust the file location and add the name of the key file 
+2. Add the private key command, you may need to adjust the file location and add the name of the key file. Input the passphrase as requested.
 
 * `$ ssh-add ~/.ssh/id_rsa`
 
@@ -38,7 +38,7 @@ Once the key is generated you can find it within the file directory you created 
 7. The command should produce something like this as a response if successful. 
 * `Hi username! You've successfully authenticated, but Github does not provide shell access`.
 
-
+# GIT Bash Commands Cheat Sheet 
 
 
 
