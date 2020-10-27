@@ -55,10 +55,14 @@ Once the key is generated you can find it within the file directory you created 
 
 ## How to Push to Github
 1. Ensure you are in the correct repository.
-2. 
+2. Run the following commands:
  
-git init
-git add .
-git commit -m 'message'
+* `git init`
+* `git add .`
+* `git commit`
+
+3. 
+
+
 
 git push -u origin master
