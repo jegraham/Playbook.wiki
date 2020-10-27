@@ -7,10 +7,23 @@ Once Git Bash is installed, the following commands will set up your Git:
 * `$ git config --global user.email "your_email@example.com"`
 * `$ git config --global color.ui true`
 
+# SSH Keys
+
+## Generating SSH Keys
 Generating the SSH Keys is the next step to successfully use Github. Complete the keys as prompted in the Git Bash window. **Remember**: Public keys are the keys that are public and can be shared while Private keys remain private and should never be shared. 
 
 * `$ ssh-keygen -t rsa -C "your_email@example.com"`
 
+Now you will need to add the Private Key: 
+ 1. Start the ssh-agent and you will receive a pid number if successful: 
+
+* `$ eval $(ssh-agent -s)`
+
+2. Add the private key command, you may need to adjust the file location and add the name of the key file 
+
+* '$ ssh-add ~/.ssh/id_rsa'
+
+## How to Add SSH Keys
 Once the key is generated you can find it within the file directory you created it on your local machine. You can now add it to Github: 
 
 1. Sign in to your Github if you have not already.
