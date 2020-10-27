@@ -42,9 +42,23 @@ Once the key is generated you can find it within the file directory you created 
 # GIT Bash Commands Cheat Sheet 
 
 ## Changing Repositories
+1. Make sure the repository has been created in Github.
+2. In Git Bash, view the current repository that you are in.
 
+* `$ git remote -v`
 
+3. Now that we know what repository we are in, we can change with the following command. You will need to modify the command with your Github URL, username, and repository name.
 
+* `$ git remote set-url origin git@github.com:user/repositoryname.git`
 
+4. Double check the repository has changed with the command in step 2. 
 
+## How to Push to Github
+1. Ensure you are in the correct repository.
+2. 
+ 
+git init
+git add .
+git commit -m 'message'
 
+git push -u origin master
