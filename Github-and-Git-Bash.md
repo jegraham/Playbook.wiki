@@ -66,6 +66,7 @@ $ git remote show https://github.com/jegraham/jegraham.github.io.git
 
 3. 
 
-
+$ git checkout -b main
+Switched to a new branch 'main'
 
 git push -u origin master
