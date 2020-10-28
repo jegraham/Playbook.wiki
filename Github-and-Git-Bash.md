@@ -60,7 +60,7 @@ Once the key is generated you can find it within the file directory you created 
 * `git init`
 * `git add .`
 * `git commit`
-* 'git status'
+* `git status`
 * `git push https://github.com/jegraham/jegraham.github.io main`
 * `git remote show https://github.com/jegraham/jegraham.github.io.git`
 * ``git log``
@@ -75,7 +75,7 @@ Once the key is generated you can find it within the file directory you created 
 ## How to change a branch 
 
 * `git checkout -b main`
-* `Switched to a new branch 'main' '
+* `Switched to a new branch 'main'`
 
 
 ## Getting More Information about our changes 
