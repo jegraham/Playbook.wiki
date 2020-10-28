@@ -66,7 +66,7 @@ Once the key is generated you can find it within the file directory you created 
 * ``git log``
 
 3. You can also skip the staging section on existing files. the -m commits are reserved for small changes.
-* 'git commit -a -m "message"
+* `git commit -a -m "message"`
 
 4. Other ways to push if the above is not working 
 * `git push -u origin master`
