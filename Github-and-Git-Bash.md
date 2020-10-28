@@ -61,12 +61,26 @@ Once the key is generated you can find it within the file directory you created 
 * `git add .`
 * `git commit`
 * 'git status'
-$ git push https://github.com/jegraham/jegraham.github.io main
-$ git remote show https://github.com/jegraham/jegraham.github.io.git
+* `git push https://github.com/jegraham/jegraham.github.io main`
+* `git remote show https://github.com/jegraham/jegraham.github.io.git`
+* ``git log``
 
-3. 
+3. You can also skip the staging section on existing files. the -m commits are reserved for small changes.
+* 'git commit -a -m "message"
 
-$ git checkout -b main
-Switched to a new branch 'main'
+4. Other ways to push if the above is not working 
+* `git push -u origin master`
+* `git push origin main --force`
 
-git push -u origin master
+# How to change a branch 
+
+* `git checkout -b main`
+* `Switched to a new branch 'main' '
+
+
+
+
+
+
+
+
