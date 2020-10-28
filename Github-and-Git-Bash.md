@@ -80,16 +80,16 @@ Once the key is generated you can find it within the file directory you created 
 
 ## Getting More Information about our changes 
 * Logs `git logs`
-* -p flag or Patch. It will show the details about each commit including the message, differences, who and when 'git log -p'
-* Search for a specific commit and grab the id in the logs 'git show' 
-* Files that were changed and where they were moved 'git log --stat'
-* To review differences the first has more information 'git diff' or 'git -u'
-* This will show the changes while in the staging environment 'git add -p' or 'git diff --staged'
+* -p flag or Patch. It will show the details about each commit including the message, differences, who and when `git log -p`
+* Search for a specific commit and grab the id in the logs `git show` 
+* Files that were changed and where they were moved `git log --stat`
+* To review differences the first has more information `git diff` or `git -u`
+* This will show the changes while in the staging environment `git add -p` or `git diff --staged`
 
 ## Deleting and Renaming Files 
-* To delete you need to be in the directory the file is located then run 'git rm <filename>' don't forget to write the commit message
-* Rename files 'git mv <filename> <new_filename>'
-
+* To delete you need to be in the directory the file is located then run `git rm <filename>` don't forget to write the commit message
+* Rename files `git mv <filename> <new_filename>`
+* Tell git to ignore certain files `.gitignore`
 
 
 
