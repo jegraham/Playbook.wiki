@@ -61,6 +61,8 @@ Once the key is generated you can find it within the file directory you created 
 * `git add .`
 * `git commit`
 * 'git status'
+$ git push https://github.com/jegraham/jegraham.github.io main
+$ git remote show https://github.com/jegraham/jegraham.github.io.git
 
 3. 
 
