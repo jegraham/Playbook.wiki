@@ -1,6 +1,18 @@
+TOOLKIT
+* Royalty Free Images - [https://unsplash.com/s/photos/code](https://unsplash.com/s/photos/code)
+* Photoshop - [https://www.photopea.com/](https://www.photopea.com/)
+* Illustrator - [https://www.designer.io/en/](https://www.designer.io/en/)
+* Website Mockup - [https://balsamiq.cloud/s6l7pe5/phrq31w/r2278](https://balsamiq.cloud/s6l7pe5/phrq31w/r2278)
+
+
+
+
+
 PROCESS 
 1. Decide on content and who I am catering too. 
-2. Create a web mock up for layout 
+2. Create a web mock up for layout - https://balsamiq.cloud/s6l7pe5/phrq31w/r2278
+3. Images - https://unsplash.com/s/photos/code
+4. Colour - https://hookagency.com/website-color-schemes/
 
 CHECKLIST 
 1. Design - I would like to keep this minimalistic with clean/neutral colours. I would also like to add hints of colour to express my creativity and love of vibrance. 
