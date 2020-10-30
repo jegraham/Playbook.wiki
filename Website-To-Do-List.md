@@ -1,3 +1,8 @@
+PROCESS 
+1. Decide on content and who I am catering too. 
+2. Create a web mock up for layout 
+
+CHECKLIST 
 1. Design - I would like to keep this minimalistic with clean/neutral colours. I would also like to add hints of colour to express my creativity and love of vibrance. 
 
 * Good Balance of White Space 
@@ -9,7 +14,7 @@
 2. Logo 
 
 * Logo - simple and descriptive 
-* Tagline - Should also look into adding SEO's to this - I wonder if it will work?
+* Tagline - Should also look into adding SEOs to this - I wonder if it will work?
 
 3. Images 
 
@@ -25,13 +30,13 @@
 5. Contact Information
 
 * Bottom of the page and a separate page "Hire Me/Contact Me"
-* Incldue name, email and social media accounts
+* Include name, email, and social media accounts
 * Contact form 
 
 6. About you
 
-* Tell story on why interested in STEM, why or how you learned. Official eduction and training, awards and recognition. Any obstacles you have faced.
-* Add personal flare and even include hobbies - volunteering  and "PERSONAL PROJECTS"
+* Tell a story on why interested in STEM, why or how you learned. Official education and training, awards, and recognition. Any obstacles you have faced.
+* Add personal flair and even include hobbies - volunteering  and "PERSONAL PROJECTS"
 * Add any relevant social media accounts.
 
 7. Content
@@ -39,4 +44,9 @@
 * Keep it relevant to your niche and brand 
 * Youtube channel, podcast
 * Current projects and sample code
-* List a spot with what I am knowledgable in and sample code - do not forget overviews - obstacles and techniques used. 
+* List a spot with what I am knowledgeable in and sample code - do not forget overviews - obstacles and techniques used. 
+
+
+
+Resources 
+* Photo Editor - [https://www.photopea.com/](https://www.photopea.com/)
