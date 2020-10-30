@@ -74,8 +74,12 @@ Once the key is generated you can find it within the file directory you created 
 
 ## How to change a branch 
 
+* Create a new Branch `git branch <new branch name>`
+* Create and Switch to New Branch `git checkout -b <new branch name>`
 * `git checkout -b main`
 * `Switched to a new branch 'main'`
+* What branch are we on (green one) `git branch`
+
 
 
 ## Getting More Information about our changes 
@@ -93,15 +97,23 @@ Once the key is generated you can find it within the file directory you created 
 
 
 ## Undoing Changes 
-* Run `git checkout <filename>` to undo changes
-* 'git status' will tell us if the changes were made
+* Run `git checkout <filename>` to undo changes.
+* 'git status' will tell us if the changes were made.
 
 OR 
 
-* Run `git reset HEAD <filename>` to undo or remove objects from the staging area
+* Run `git reset HEAD <filename>` to undo or remove objects from the staging area.
 
 
+## Amending Commits (LOCAL only)
+* To overwrite previous commits `git commit --amend` Double check the changes you did before this command is correct and the commit message is up to date.
 
+
+## Rollbacks 
+* Revert changes that were previously made `git revert HEAD`. This will show the exact changes that were made, it is best to enter a reason for the Rollback (similar to how to commit messages work). 
+* It is a good idea to look at the logs to see further details on the revert and the changes that were made.
+
+* Revert to specific commit `git revert <Commit Id as found in Logs>`
 
 
 
