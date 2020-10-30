@@ -92,5 +92,21 @@ Once the key is generated you can find it within the file directory you created 
 * Tell git to ignore certain files `.gitignore`
 
 
+## Undoing Changes 
+* Run `git checkout <filename>` to undo changes
+* 'git status' will tell us if the changes were made
+
+OR 
+
+* Run `git reset HEAD <filename>` to undo or remove objects from the staging area
+
+
+
+
+
+
+
+
+
 
 
