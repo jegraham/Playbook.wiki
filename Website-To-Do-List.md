@@ -71,3 +71,4 @@ https://coolors.co/d7263d-f46036-2e294e-1b998b-c5d86d
 https://bootstrapmade.com/demo/iPortfolio/
 https://www.w3schools.com/react/default.asp
 https://speckyboy.com/css-javascript-text-animation-snippets/
+https://stackoverflow.com/questions/62056294/github-folders-have-a-white-arrow-on-them
