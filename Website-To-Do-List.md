@@ -66,7 +66,9 @@ Resources
 * Photo Editor - [https://www.photopea.com/](https://www.photopea.com/)
 
 
-
+WISH LIST 
+* Add in Blog (Jekyll) - https://pages.github.com/
+* Update the layout for mobile
 
 Latest Links 
 https://coolors.co/d7263d-f46036-2e294e-1b998b-c5d86d
