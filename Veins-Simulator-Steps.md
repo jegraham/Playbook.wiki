@@ -44,6 +44,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 
 # New Project
 [Video Playlist - Defeated Engineer](https://www.youtube.com/watch?v=Ffd8RrK2wu0&list=PLJfaBuRXBgpd6Qg4hqS2Ul9blAYYFx5XG&index=2)
+[Dr. Joanne Skiles Youtube Channel](https://www.youtube.com/watch?v=mGvhbrw05sQ)
 1. Start SUMO 
 2. Start OMNet++ 
 3. Open the omnetpp.ini
@@ -57,6 +58,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 <launch> 
    <copy file ="<>.net.xml"/>
    <copy file ="<>.rou.xml"/>
+   <copy file ="<>.poly.xml"/>
    <copy file ="<>.sumocfg" type="config"/>
 </launch>
 `
@@ -68,7 +70,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 13. Change the network name to the NED network class name. 
 14. Update the `Obstacle parameters` to `*.obstacles.debug = false`
 15. Update the `TraCIScenarioManager parameters` to the correct launch config filename 
-16. Modify the file as needed for accidents, RSUs, Beacons, and more. 
+16. Modify the file as needed for accidents, RSUs, Beacons, nodes, viability, and more. 
 17. To enable beacons modify the .ini file and copy the following code into `veins/modules/application/traci/MyVeinsApp.cc` file 
 
 `
@@ -85,21 +87,29 @@ else{
 }
 `
 
-18. Save the current work. 
+18. Add `bool hasStopped;` in the `MyVeinsApp.h` file
+19. Refresh and save the current work. 
+20. set the SUMO_HOME
 
 
+## Results 
+1. Results are found under `veins/results/<results name>.vec` this will create a new analysis. 
+2. Browse data and view specific vehicles. 
+3. Right-click and select plot on the data you would like to plot (e.g. vector) and a graph will be generated in a new tab. More can be selected with SHIFT/CTRL and clicking. 
+4. To customize the graph right-click and modify as needed.
+5. Adding the data you would like to a dataset can be done by right-clicking in the data tab. Charts can be created this way as well.
+6. You can right-click this highlighted data and export. 
+7. 
 
-- Results are found under `veins/results/<results name>.vec` this will create a new analysis. 
-- Browse data and view specific vehicles. 
-- 
 
 
 
 # Starting a Project 
 1. If you are using instant veins start the virtual machine, if not proceed to step 2.
-2. Start SUMO 
+2. Start SUMO. The command can also be used for this `<veins location>/sumo-launchd.py -vv -c <Sumo location>/bin/sumo.exe`
 3. Open the project in OMNeTT++
-4. 
+4. Gather the OSM Map 
+5.
 
 
 
