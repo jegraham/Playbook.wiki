@@ -18,11 +18,15 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 3. Run the executable found under  `C:\Users\user\src\sumo-1.8.0\bin\sumo.exe' or run the executable installer file.
 4. Download [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/download/en/details.aspx?id=5555) (Currently running Visual C++ 2015)
 5. Open the SUMO GUI and examples can be found under 'docs/examples'
-6. Follow the [Windows build instructions](https://sumo.dlr.de/docs/Installing/Windows_Build.html)
+6. ** Follow the [Windows build instructions](https://sumo.dlr.de/docs/Installing/Windows_Build.html)**
+7. 
 
 ## OMNeTT++
 1. Download and extract the compatible [OMNett++](https://omnetpp.org/download-items/Veins.html)
-2. Run the executable
+2. Run the command '<file location>\omnetpp-5.6.2\mingwenv.cmd'
+3. In the command window './configure'
+4. Examine for errors 'make'
+5. Start 'omnetpp'
 
 ## Veins
 1. Download and extract the compatible [Veins](https://veins.car2x.org/tutorial/)
