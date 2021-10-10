@@ -15,31 +15,31 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 ## SUMO
 1. Download and extract the compatible [SUMO](https://sumo.dlr.de/docs/Downloads.php) 
 2. Create a copy of the extracted folder `C:\Users\user\src\sumo-1.8.0`.
-3. Run the executable found under  `C:\Users\user\src\sumo-1.8.0\bin\sumo.exe' or run the executable installer file.
+3. Run the executable found under `C:\Users\user\src\sumo-1.8.0\bin\sumo.exe` or run the executable installer file.
 4. Download [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/download/en/details.aspx?id=5555) (Currently running Visual C++ 2015)
-5. Open the SUMO GUI and examples can be found under 'docs/examples'
+5. Open the SUMO GUI and examples can be found under `docs/examples`
 6. ** Follow the [Windows build instructions](https://sumo.dlr.de/docs/Installing/Windows_Build.html)**
 7. 
 
 ## OMNeT++
 1. Download and extract the compatible [OMNett++](https://omnetpp.org/download-items/Veins.html)
-2. Run the command '<file location>\omnetpp-5.6.2\mingwenv.cmd'
-3. In the command window './configure'
-4. Examine for errors 'make'
-5. Start 'omnetpp'
+2. Run the command `<file location>\omnetpp-5.6.2\mingwenv.cmd`
+3. In the command window `./configure`
+4. Examine for errors `make`
+5. Start `omnetpp`
 
 ## Veins
 1. Download and extract the compatible [Veins](https://veins.car2x.org/tutorial/)
-2. Run 'omnettpp' in the ming command window. 
-3. Open Veins in 'File > Import > General > Existing Projects into Workspace' select and unpack the framework.
+2. Run `omnettpp` in the ming command window. 
+3. Open Veins in `File > Import > General > Existing Projects into Workspace` select and unpack the framework.
 4. Finish
 5. Select 'Project > Build All' in the OMNeT++ IDE
 
 # Setup  
-1. In OMNeT++ Ming window test SUMO by changing to '<veins install location>/veins-5.1/examples/veins'
-2. '/c/Users/graha/sumo-1.8.0/bin/sumo.exe -c erlangen.sumo.cfg', this will tell you if SUMO is successful. 
-3. To run the veins DEMO '<veins install location> -vv -c /c/Users/graha/sumo-1.8.0/bin/sumo.exe'
-4. Go to OMNeT++ and select 'veins > examples > veins > omnetpp.ini' and run as simulation.#
+1. In OMNeT++ Ming window test SUMO by changing to `<veins install location>/veins-5.1/examples/veins`
+2. `/c/Users/graha/sumo-1.8.0/bin/sumo.exe -c erlangen.sumo.cfg`, this will tell you if SUMO is successful. 
+3. To run the veins DEMO `<veins install location> -vv -c /c/Users/graha/sumo-1.8.0/bin/sumo.exe`
+4. Go to OMNeT++ and select `veins > examples > veins > omnetpp.ini` and run as simulation.#
 
 # New Project
 [Video Playlist - Defeated Engineer](https://www.youtube.com/watch?v=Ffd8RrK2wu0&list=PLJfaBuRXBgpd6Qg4hqS2Ul9blAYYFx5XG&index=2)
@@ -50,7 +50,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 5. 
 
 
-- Results are found under 'veins/results/<results name>.vec' this will create a new analysis. 
+- Results are found under `veins/results/<results name>.vec` this will create a new analysis. 
 - Browse data and view specific vehicles. 
 - 
 
