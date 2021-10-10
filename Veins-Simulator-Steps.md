@@ -27,6 +27,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 3. In the command window `./configure`
 4. Examine for errors `make`
 5. Start `omnetpp`
+5. Examples in `<SUMO install location>/docs/tutorials`
 
 ## Veins
 1. Download and extract the compatible [Veins](https://veins.car2x.org/tutorial/)
@@ -46,8 +47,46 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 1. Start SUMO 
 2. Start OMNet++ 
 3. Open the omnetpp.ini
-4. Create a new directory under Veins Examples. 
-5. 
+4. Create a new directory or project under Veins Examples as an empty project.
+5. Copy the three generated files into workspace.omnettpp folder
+6. Go to the 
+7. edit .launchd.xml and enter 
+
+`<?XML version="1.0"?>
+<!-- debug config -->
+<launch> 
+   <copy file ="<>.net.xml"/>
+   <copy file ="<>.rou.xml"/>
+   <copy file ="<>.sumocfg" type="config"/>
+</launch>
+`
+8. Copy the veins example files `antenna.xml` and `config.xml` into workspace folder
+9. OMNeT++ create a new empty Network File `New File/Netwrok Description File (NED)` and place in the same project folder. 
+10. Copy text in the veins example file `RSUExampleScenario.ned` and place in the new NED. Modify as needed (e.g. Netowork class name changes)
+11. Right-click on the project name, select properties and go to Project References. Select the `veins` checkbox
+12. Copy the veins example `omnetpp.ini` file. 
+13. Change the network name to the NED network class name. 
+14. Update the `Obstacle parameters` to `*.obstacles.debug = false`
+15. Update the `TraCIScenarioManager parameters` to the correct launch config filename 
+16. Modify the file as needed for accidents, RSUs, Beacons, and more. 
+17. To enable beacons modify the .ini file and copy the following code into `veins/modules/application/traci/MyVeinsApp.cc` file 
+
+`
+void MyVeinsApp::onBSM(DemoSafetyMessage* bsm){
+if (hasStopped==false){
+  traciVehicle->setSpeedMode(0x1f);
+  traciVehiccle->setSpeed(0);
+  hasStopped==true;
+}
+else{
+  traciVehicle->setSpeedMode(0x1f);
+  traciVehiccle->setSpeed(20);
+  hasStopped==false;
+}
+`
+
+18. Save the current work. 
+
 
 
 - Results are found under `veins/results/<results name>.vec` this will create a new analysis. 
