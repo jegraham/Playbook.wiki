@@ -14,7 +14,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 # Installation
 ## SUMO
 1. Download and extract the compatible [SUMO](https://sumo.dlr.de/docs/Downloads.php) 
-2. Create a copy of the extracted folder 'C:\Users\user\src\sumo-1.8.0'.
+2. Create a copy of the extracted folder `C:\Users\user\src\sumo-1.8.0`.
 3. Run the executable found under  `C:\Users\user\src\sumo-1.8.0\bin\sumo.exe' or run the executable installer file.
 4. Download [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/download/en/details.aspx?id=5555) (Currently running Visual C++ 2015)
 5. Open the SUMO GUI and examples can be found under 'docs/examples'
