@@ -14,11 +14,16 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 # Installation
 ## SUMO
 1. Download and extract the compatible [SUMO](https://sumo.dlr.de/docs/Downloads.php) 
-2. Run the executable.
+2. Create a copy of the extracted folder 'C:\Users\user\src\sumo-1.8.0'.
+3. Run the executable found under  `C:\Users\user\src\sumo-1.8.0\bin\sumo.exe'.
+4. Download [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/download/en/details.aspx?id=5555)
 
 ## OMNeTT++
+1. Download and extract the compatible [OMNett++](https://omnetpp.org/download-items/Veins.html)
+2. Run the executable
 
 ## Veins
-
+1. Download and extract the compatible [Veins](https://veins.car2x.org/tutorial/)
+2. 
 
 # Setup  
