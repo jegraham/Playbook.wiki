@@ -53,15 +53,13 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 6. Go to the 
 7. edit .launchd.xml and enter 
 
-`<?XML version="1.0"?>
-<!-- debug config -->
-<launch> 
-   <copy file ="<>.net.xml"/>
+`<?XML version="1.0"?> <!-- debug config -->
+<launch>    <copy file ="<>.net.xml"/>
    <copy file ="<>.rou.xml"/>
    <copy file ="<>.poly.xml"/>
    <copy file ="<>.sumocfg" type="config"/>
-</launch>
-`
+</launch>`
+
 8. Copy the veins example files `antenna.xml` and `config.xml` into workspace folder
 9. OMNeT++ create a new empty Network File `New File/Netwrok Description File (NED)` and place in the same project folder. 
 10. Copy text in the veins example file `RSUExampleScenario.ned` and place in the new NED. Modify as needed (e.g. Netowork class name changes)
