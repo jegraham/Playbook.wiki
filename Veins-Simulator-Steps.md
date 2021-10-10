@@ -33,3 +33,12 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 2. 
 
 # Setup  
+
+# Starting a Project 
+1. If you are using instant veins start the virtual machine, if not proceed to step 2.
+2. Start SUMO 
+3. Open the project in OMNeTT++
+4. 
+
+
+
