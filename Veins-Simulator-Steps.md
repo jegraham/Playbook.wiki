@@ -42,3 +42,14 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 
 
 
+#Assignment 1 
+(a) A real-world map: OpenStreetMap.
+(b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent
+destination for it to traverse the region.
+(c) One or more Roadside Units deployed on the region.
+(d) Vehicles must send beacon messages (periodic control messages) to the RSU.
+(e) RSUs must reply back to the beacon messages.
+(f) Students should report the total number of messages, the number of beacon messages, and the number
+of reply messages, packet delivery ratio (general and per vehicle).
+(g) Additional – to add a LTE or 5G tower in the simulation scenario.
+
