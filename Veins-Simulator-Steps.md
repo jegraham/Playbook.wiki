@@ -8,7 +8,7 @@ SUMO - https://sumo.dlr.de/docs/Downloads.php <br />
 OMNeT++ - https://omnetpp.org/download-items/Veins.html <br />
 Veins - https://veins.car2x.org/tutorial/ <br />
 
-> Review [compatibility](http://veins.car2x.org/download/#compatibility): Currently Veins 5.1, SUMO 1.10 (1.8 is reccommended), OMNeTT++ 5.6.2 on Windows 10.
+> Review [compatibility](http://veins.car2x.org/download/#compatibility): Currently Veins 5.1, SUMO 1.10 (1.8 is reccommended), OMNeT++ 5.6.2 on Windows 10.
 
 
 # Installation
@@ -21,7 +21,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 6. ** Follow the [Windows build instructions](https://sumo.dlr.de/docs/Installing/Windows_Build.html)**
 7. 
 
-## OMNeTT++
+## OMNeT++
 1. Download and extract the compatible [OMNett++](https://omnetpp.org/download-items/Veins.html)
 2. Run the command '<file location>\omnetpp-5.6.2\mingwenv.cmd'
 3. In the command window './configure'
@@ -30,9 +30,31 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 
 ## Veins
 1. Download and extract the compatible [Veins](https://veins.car2x.org/tutorial/)
-2. 
+2. Run 'omnettpp' in the ming command window. 
+3. Open Veins in 'File > Import > General > Existing Projects into Workspace' select and unpack the framework.
+4. Finish
+5. Select 'Project > Build All' in the OMNeT++ IDE
 
 # Setup  
+1. In OMNeT++ Ming window test SUMO by changing to '<veins install location>/veins-5.1/examples/veins'
+2. '/c/Users/graha/sumo-1.8.0/bin/sumo.exe -c erlangen.sumo.cfg', this will tell you if SUMO is successful. 
+3. To run the veins DEMO '<veins install location> -vv -c /c/Users/graha/sumo-1.8.0/bin/sumo.exe'
+4. Go to OMNeT++ and select 'veins > examples > veins > omnetpp.ini' and run as simulation.#
+
+# New Project
+[Video Playlist - Defeated Engineer](https://www.youtube.com/watch?v=Ffd8RrK2wu0&list=PLJfaBuRXBgpd6Qg4hqS2Ul9blAYYFx5XG&index=2)
+1. Start SUMO 
+2. Start OMNet++ 
+3. Open the omnetpp.ini
+4. Create a new directory under Veins Examples. 
+5. 
+
+
+- Results are found under 'veins/results/<results name>.vec' this will create a new analysis. 
+- Browse data and view specific vehicles. 
+- 
+
+
 
 # Starting a Project 
 1. If you are using instant veins start the virtual machine, if not proceed to step 2.
@@ -43,21 +65,23 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 
 
 # Assignment 1 
-a) A real-world map: OpenStreetMap.
+**a) A real-world map: OpenStreetMap.**
 - This is accomplished by exporting a map of your choice from [OpenStreetMap](https://www.openstreetmap.org/#map=2/71.4/-96.7)
 
-b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent destination for it to traverse the region.
+**b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent destination for it to traverse the region.**
 - This is possible in SUMO by default. 
 
-c) One or more Roadside Units (RSU) deployed on the region.
+**c) One or more Roadside Units (RSU) deployed on the region.**
 - This is set in the omnetpp.ini file under Source and RSU Settings.
 
-d) Vehicles must send beacon messages (periodic control messages) to the RSU.
+**d) Vehicles must send beacon messages (periodic control messages) to the RSU.**
 - This is set in the omnetpp.ini file under Source and RSU Settings and accomplished when the run is set to withBeaconing
 
-e) RSUs must reply back to the beacon messages.
-- This is set in the omnetpp.ini file under Source and RSU Settings.
+**e) RSUs must reply back to the beacon messages.**
+- This is set in the omnetpp.ini file under Source and RSU Settings and Mobility settings.
 
-f) Students should report the total number of messages, the number of beacon messages, and the number of reply messages, packet delivery ratio (general and per vehicle).
-g) Additional – to add a LTE or 5G tower in the simulation scenario.
+**f) Students should report the total number of messages, the number of beacon messages, and the number of reply messages, packet delivery ratio (general and per vehicle).**
+- Results are found under 'veins/results/<results name>.vec '
+
+**g) Additional – to add a LTE or 5G tower in the simulation scenario.**
 
