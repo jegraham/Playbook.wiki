@@ -109,13 +109,17 @@ else{
 2. Start SUMO. The command can also be used for this `<veins location>/sumo-launchd.py -vv -c <Sumo location>/bin/sumo.exe`
 3. Open the project in OMNeTT++
 4. Gather the OSM Map 
-5.
-
+5. Convert the OSM File `--osm-files /src/Orlando.osm --output-file Orlando.net.xml --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.guess-signals --tls.discard-simple --tls.join`
+6. Create Random Trips `randomTrips.py -n Orlando.net.xml -e 1000 -o Orlando.trips.xml`
+7. Create Routes `duarouter -n Orlando.net.xml --route-files Orlando.trips.xml -o Orlando.rou.xml --ignore-errors`
+8. Create or copy the SUMO configuration folder `cfg.sumo`
 
 
 # Assignment 1 
 **a) A real-world map: OpenStreetMap.**
 - This is accomplished by exporting a map of your choice from [OpenStreetMap](https://www.openstreetmap.org/#map=2/71.4/-96.7)
+- Convert the OSM File `--osm-files /src/Orlando.osm --output-file Orlando.net.xml --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.guess-signals --tls.discard-simple --tls.join`
+
 
 **b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent destination for it to traverse the region.**
 - This is possible in SUMO by default. 
