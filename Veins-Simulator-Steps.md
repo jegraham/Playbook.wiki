@@ -42,14 +42,22 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 
 
 
-#Assignment 1 
-(a) A real-world map: OpenStreetMap.
-(b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent
-destination for it to traverse the region.
-(c) One or more Roadside Units deployed on the region.
-(d) Vehicles must send beacon messages (periodic control messages) to the RSU.
-(e) RSUs must reply back to the beacon messages.
-(f) Students should report the total number of messages, the number of beacon messages, and the number
-of reply messages, packet delivery ratio (general and per vehicle).
-(g) Additional – to add a LTE or 5G tower in the simulation scenario.
+# Assignment 1 
+a) A real-world map: OpenStreetMap.
+- This is accomplished by exporting a map of your choice from [OpenStreetMap](https://www.openstreetmap.org/#map=2/71.4/-96.7)
+
+b) A set of mobile nodes, vehicles, that will move around the map. Each vehicle must have an independent destination for it to traverse the region.
+- This is possible in SUMO by default. 
+
+c) One or more Roadside Units (RSU) deployed on the region.
+- This is set in the omnetpp.ini file under Source and RSU Settings.
+
+d) Vehicles must send beacon messages (periodic control messages) to the RSU.
+- This is set in the omnetpp.ini file under Source and RSU Settings and accomplished when the run is set to withBeaconing
+
+e) RSUs must reply back to the beacon messages.
+- This is set in the omnetpp.ini file under Source and RSU Settings.
+
+f) Students should report the total number of messages, the number of beacon messages, and the number of reply messages, packet delivery ratio (general and per vehicle).
+g) Additional – to add a LTE or 5G tower in the simulation scenario.
 
