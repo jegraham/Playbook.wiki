@@ -111,6 +111,7 @@ else{
 6. Create Random Trips `randomTrips.py -n Orlando.net.xml -e 1000 -o Orlando.trips.xml`
 7. Create Routes `duarouter -n Orlando.net.xml --route-files Orlando.trips.xml -o Orlando.rou.xml --ignore-errors`
 8. Create or copy the SUMO configuration folder `cfg.sumo`
+9. You can convert your .osm to poly [here.](https://github.com/xobx-cherif/Sumo-OpenStreetMap/blob/master/README.md)
 
 
 # Assignment 1 
