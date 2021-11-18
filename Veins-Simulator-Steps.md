@@ -119,6 +119,7 @@ else{
 8. Create or copy the SUMO configuration folder `cfg.sumo`
 9. You can convert your .osm to poly [here.](https://github.com/xobx-cherif/Sumo-OpenStreetMap/blob/master/README.md)
 
+Workspace Location `C:\Users\graha\Downloads\veins-5.1\veins-veins-5.1\examples\veins`
 
 # Assignment 1 
 **a) A real-world map: OpenStreetMap.**
