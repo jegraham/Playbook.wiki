@@ -22,7 +22,7 @@ Veins - https://veins.car2x.org/tutorial/ <br />
 7. 
 
 ## OMNeT++
-1. Download and extract the compatible [OMNett++](https://omnetpp.org/download-items/Veins.html)
+1. Download and extract the compatible [OMNett++](https://omnetpp.org/download/)
 2. Run the command `<file location>\omnetpp-5.6.2\mingwenv.cmd`
 3. In the command window `./configure`
 4. Examine for errors `make`
