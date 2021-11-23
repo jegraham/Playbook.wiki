@@ -121,6 +121,10 @@ else{
 
 Workspace Location `C:\Users\graha\Downloads\veins-5.1\veins-veins-5.1\examples\veins`
 
+# Notes 
+* Randomly Generate Routes `/home/veins/src/sumo/tools/randomTrips.py -n Orlando.net.xml -r Orlando.rou.xml --random` 
+
+
 # Assignment 1 
 **a) A real-world map: OpenStreetMap.**
 - This is accomplished by exporting a map of your choice from [OpenStreetMap](https://www.openstreetmap.org/#map=2/71.4/-96.7)
