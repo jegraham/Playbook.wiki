@@ -124,6 +124,7 @@ Workspace Location `C:\Users\graha\Downloads\veins-5.1\veins-veins-5.1\examples\
 # Notes 
 * Randomly Generate Routes `/home/veins/src/sumo/tools/randomTrips.py -n Orlando.net.xml -r Orlando.rou.xml --random` 
 * Custom Parameters - https://www.youtube.com/watch?v=0SwZJvbY_4o&t=185s
+* Example parameter - https://github.com/bbpatil/simple_hubswitch
 
 # Assignment 1 
 **a) A real-world map: OpenStreetMap.**
