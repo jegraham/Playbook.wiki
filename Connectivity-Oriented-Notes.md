@@ -14,9 +14,10 @@
 
 # Requirements 
 * Veins 5.2 
-* Omnetpp 6
+* Omnet++ 6
 * Sumo 5G 1.2.0
 * Inet 4.3.2
+* Instant Veins: Veins 5.2 Omnet++ 5.7/6/56.2, SimuLTE, 1.2.0, Sumo 1.11.0, Veins_Inet, Inet 4.2.8/4.3.5/3.8.1
 
 # Steps to Install and Run 
 1. 
