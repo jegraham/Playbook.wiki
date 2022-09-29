@@ -20,4 +20,7 @@
 * Instant Veins: Veins 5.2 Omnet++ 5.7/6/56.2, SimuLTE, 1.2.0, Sumo 1.11.0, Veins_Inet, Inet 4.2.8/4.3.5/3.8.1
 
 # Steps to Install and Run 
-1. 
+1. VM Compatibility [here](https://github.com/sommer/veins/releases)
+2. Download and Release Notes [here](https://veins.car2x.org/documentation/instant-veins/)
+3. Run the 5.0 Instant Simulator after download
+4. Simu5G [install](http://simu5g.org/)
