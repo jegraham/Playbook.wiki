@@ -10,4 +10,4 @@
 # Steps to Install and Run 
 1. VM Compatibility [here](https://github.com/sommer/veins/releases)
 2. Download and Release Notes [here](https://veins.car2x.org/documentation/instant-veins/)
-3. 
+3. Run the 5.0 Instant Simulator after download
