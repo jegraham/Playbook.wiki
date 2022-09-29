@@ -8,7 +8,7 @@
 * [Veins 5.2](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/veins-5.2.zip)
 * [Sumo 1.2.0](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/Simu5G-1.2.0.zip)
 * [Inet 4.3.2](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/inet-4.3.2-src.zip)
-* [My Project (4)](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/myProject(4).zip)
+* [My Project (4)](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/myProject%284%29.zip)
 
 3. ISO for VM Available - Reach out to Penghan 
 
