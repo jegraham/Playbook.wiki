@@ -3,8 +3,11 @@
 
 # Requirements 
 * Veins 5.0 
-* Omnetpp 5.5.1
+* Omnet++ 5.5.1
 * Sumo 1.2.0
+* Instant Veins: Veins 5.0, Omnet++ 5.5.1, Sumo 1.2.0, INET 4.1.1, Veins_INET
 
 # Steps to Install and Run 
-1. 
+1. VM Compatibility [here](https://github.com/sommer/veins/releases)
+2. Download and Release Notes [here](https://veins.car2x.org/documentation/instant-veins/)
+3. 
