@@ -12,7 +12,7 @@
 2. Run the OVA file in VMWare 
 3. Enable file sharing [instructions here](https://docs.vmware.com/en/VMware-Workstation-Pro/16.0/com.vmware.ws.using.doc/GUID-D6D9A5FD-7F5F-4C95-AFAB-EDE9335F5562.html)
 4. Shared folder is located in Computer > mnt > hgsf
-5. Create the shared folder `sudo mkdir -p /mnt/hgfs/' 
+5. Create the shared folder `sudo mkdir -p /mnt/hgfs/` 
 6. Allow access to the shared folder 'sudo /usr/bin/vmhgfs-fuse .host:/ /mnt/hgfs/ -o subtype=vmhgfs-fuse,allow_other`
 7. Import the veins project into instant veins
 8. Veins project is located in **Computer > home > veins > src**
