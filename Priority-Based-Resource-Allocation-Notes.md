@@ -11,8 +11,10 @@
 1. Download Instant Veins 5.0 & VMWare 
 2. Run the OVA file in VMWare 
 3. Enable file sharing [instructions here](https://docs.vmware.com/en/VMware-Workstation-Pro/16.0/com.vmware.ws.using.doc/GUID-D6D9A5FD-7F5F-4C95-AFAB-EDE9335F5562.html)
-4. Import the veins project into instant veins
-5. 
+4. Shared folder is located in Computer > mnt > hgsf
+5. Import the veins project into instant veins
+6. Veins project is located in **Computer > home > veins > src**
+7.
 
 # Steps to Install and Run 
 1. VM Compatibility [here](https://github.com/sommer/veins/releases)
