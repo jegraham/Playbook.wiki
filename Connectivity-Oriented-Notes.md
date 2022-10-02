@@ -19,7 +19,15 @@
 * Inet 4.3.2
 * Instant Veins: Veins 5.2 Omnet++ 5.7/6/56.2, SimuLTE, 1.2.0, Sumo 1.11.0, Veins_Inet, Inet 4.2.8/4.3.5/3.8.1
 
-# Steps to Install and Run 
+# Instant Veins Setup Option
+1. Download Instant Veins 5.0 & VMWare 
+2. Run the OVA file in VMWare 
+3. Enable file sharing Settings>Options>SharedFiles>Always enabled
+4. Import the veins project (project 3 or 4) into instant veins
+5. 
+
+
+# Local Machine Option
 1. VM Compatibility [here](https://github.com/sommer/veins/releases)
 2. Download and Release Notes [here](https://veins.car2x.org/documentation/instant-veins/)
 3. Run the 5.0 Instant Simulator after download
