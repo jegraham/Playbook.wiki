@@ -22,7 +22,7 @@
 # Instant Veins Setup Option
 1. Download Instant Veins 5.0 & VMWare 
 2. Run the OVA file in VMWare 
-3. Enable file sharing Settings>Options>SharedFiles>Always enabled
+3. Enable file sharing [instructions here]{https://docs.vmware.com/en/VMware-Workstation-Pro/16.0/com.vmware.ws.using.doc/GUID-D6D9A5FD-7F5F-4C95-AFAB-EDE9335F5562.html}
 4. Import the veins project (project 3 or 4) into instant veins
 5. 
 
