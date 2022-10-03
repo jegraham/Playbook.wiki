@@ -26,10 +26,11 @@
 4. Shared folder is located in Computer > mnt > hgsf
 5. Create the shared folder `sudo mkdir -p /mnt/hgfs/` 
 6. Allow access to the shared folder `sudo /usr/bin/vmhgfs-fuse .host:/ /mnt/hgfs/ -o subtype=vmhgfs-fuse,allow_other`
-7. Import the veins project (projects 3 or 4) into instant veins
-8. Veins project is located in **Computer > home > veins > src**
+7. Take a snapshot of the pre-import and include the date
+8. Import the veins project (projects 3 or 4) into instant veins `Home>1-<Project Name>`
+9. Veins project is located in **Computer > home > src > veins**
 
-**Status: Working on import**
+**Status: Working on testing import**
 
 
 
@@ -38,3 +39,15 @@
 2. Download and Release Notes [here](https://veins.car2x.org/documentation/instant-veins/)
 3. Run the 5.0 Instant Simulator after download
 4. Simu5G [install](http://simu5g.org/)
+
+# Starting Simulator
+1. Start SUMO 
+* `../veins/src/veins/sumo-launchd.py -vv -c Home/src/sumo/bin/sumo.exe`
+2. Open the project in OMNeTT++, Open MingMW and run omnetpp
+* `../veins/src/omnetpp-5.7/mingwenv.cmd`
+3. Run the `omnetpp`
+4. 
+
+ROADBLOCK: Unable to start Ming command window
+
+
