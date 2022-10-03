@@ -16,10 +16,9 @@
 6. Allow access to the shared folder `sudo /usr/bin/vmhgfs-fuse .host:/ /mnt/hgfs/ -o subtype=vmhgfs-fuse,allow_other`
 7. Take a snapshot of the pre-import and include date
 8. Import the veins project into instant veins `Home>1-<Project Name>`
-9. Veins project is located in **Computer > home > veins > src**
-10. 
+9. Veins project is located in **Computer > home > src > veins**
 
-**Status: Working on import**
+**Status: Working on testing import**
 
 
 # Steps to Install and Run 
@@ -28,3 +27,13 @@
 3. Run the 4.7.1 Version 
 4. Proceed with [upgrading](https://veins.car2x.org/documentation/upgrading/) to 5.0 
 5. Run the 5.0 Instant Simulator after download
+
+# Starting Simulator
+1. Start SUMO 
+* `../veins/src/veins/sumo-launchd.py -vv -c Home/src/sumo/bin/sumo.exe`
+2. Open the project in OMNeTT++, Open MingMW and run omnetpp
+* `../veins/src/omnetpp-5.7/mingwenv.cmd`
+3. Run the `omnetpp`
+4. 
+
+ROADBLOCK: Unable to start Ming command window
