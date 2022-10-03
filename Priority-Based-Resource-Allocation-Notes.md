@@ -15,7 +15,7 @@
 5. Create the shared folder `sudo mkdir -p /mnt/hgfs/` 
 6. Allow access to the shared folder `sudo /usr/bin/vmhgfs-fuse .host:/ /mnt/hgfs/ -o subtype=vmhgfs-fuse,allow_other`
 7. Take a snapshot of the pre-import and include date
-8. Import the veins project (projects 3 or 4) into instant veins
+8. Import the veins project into instant veins `Home>1-<Project Name>`
 9. Veins project is located in **Computer > home > veins > src**
 10. 
 
