@@ -46,7 +46,7 @@
 4. Simu5G [install](http://simu5g.org/)
 
 # Starting Simulator
-1. Start SUMO 
+1. Start SUMO with a command or by selecting the "sumo-launched" application
 * `../veins/src/veins/sumo-launchd.py -vv -c Home/src/sumo/bin/sumo.exe`
 2. Open the project in OMNeTT++, Open MingMW and run omnetpp
 * `../veins/src/omnetpp-5.7/mingwenv.cmd`
