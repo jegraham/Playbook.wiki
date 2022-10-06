@@ -41,6 +41,7 @@
 4. 
 
 ROADBLOCK: Need to setup Ubuntu 
+* https://support.hp.com/us-en/document/ish_5637142-5637191-16#:~:text=Turn%20on%20the%20computer%2C%20and,settings%20and%20exit%20BIOS%20Setup.
 * https://linuxconfig.org/how-to-install-ubuntu-20-04-alongside-windows-10-dual-boot 
 * [https://phoenixnap.com/kb/hyper-v-ubuntu](https://phoenixnap.com/kb/hyper-v-ubuntu?fbclid=IwAR0cFrxtYkIpCPR0V4Pfm5kSYVYuU4WosekvbDpD2_ks_9xRpIwed98LSLA)
 
