@@ -40,4 +40,7 @@
 3. Run the `omnetpp`
 4. 
 
-ROADBLOCK: Unable to start Ming command window
+ROADBLOCK: Need to setup Ubuntu 
+* https://linuxconfig.org/how-to-install-ubuntu-20-04-alongside-windows-10-dual-boot 
+* [https://phoenixnap.com/kb/hyper-v-ubuntu](https://phoenixnap.com/kb/hyper-v-ubuntu?fbclid=IwAR0cFrxtYkIpCPR0V4Pfm5kSYVYuU4WosekvbDpD2_ks_9xRpIwed98LSLA)
+
