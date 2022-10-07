@@ -6,6 +6,7 @@
 #Download Links
 SUMO - https://sumo.dlr.de/docs/Downloads.php <br />
 OMNeT++ - https://omnetpp.org/download-items/Veins.html <br />
+OMNeT++ Install - https://doc.omnetpp.org/omnetpp/InstallGuide.pdf <br />
 Veins - https://veins.car2x.org/tutorial/ <br />
 
 > Review [compatibility](http://veins.car2x.org/download/#compatibility): Currently Veins 5.1, SUMO 1.10 (1.8 is reccommended), OMNeT++ 5.6.2 on Windows 10.
