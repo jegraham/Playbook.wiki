@@ -44,7 +44,7 @@ directory and add a line something like this:
 * Recompile a single library - `make clean` & `make`
 
 # Vehicles in Network Simulation (Veins)
-* (Veins download)[https://veins.car2x.org/tutorial/]
+* [Veins download](https://veins.car2x.org/tutorial/)
 * Start SUMO 
 * Start Omnetp++ Run `omnetpp`
 * Import the veins project by selecting `ile > Import > General: Existing Projects into Workspace`
