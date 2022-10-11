@@ -1,3 +1,6 @@
+# Dual-Boot Setup 
+Instructions to configure a dual boot setup on a Windows System are found [here](https://linuxconfig.org/how-to-install-ubuntu-20-04-alongside-windows-10-dual-boot)
+
 
 # Install Simulation of Urban MObility (SUMO) 1.2.0 or Latest (1.14)
 * [Download Links SUMO](https://sumo.dlr.de/docs/Downloads.php)
@@ -11,11 +14,19 @@
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
 * Add prerequisite packages 
   * `sudo apt-get update`
+  * `sudo apt-get install build-essential clang lld gdb bison flex perl \ python3 python3-pip qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools \ libqt5opengl5-dev libxml2-dev zlib1g-dev doxygen graphviz` 
+  * `sudo apt-get install osgearth libosgearth-dev`
+  * `sudo apt-get install libopenscenegraph-dev`
 
-* Set the environment path `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
+
+
+
+
+* Set the environment path 
+   * `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
 * To set the environment variables permanently, edit .profile or .zprofile in your home
 directory and add a line something like this:
-`[ -f "$HOME/omnetpp-6.0/setenv" ] && source "$HOME/omnetpp-6.0/setenv"`
+   * `[ -f "$HOME/omnetpp-6.0/setenv" ] && source "$HOME/omnetpp-6.0/setenv"`
 * Configure `./configure`
 * Install any missing files, first install required swig, python, python3-posix-ipc, libopenscenegraph-dev
 * Complete the build by making `make` in order to take advantage of multiple processor cores `make -j8` can be used.
