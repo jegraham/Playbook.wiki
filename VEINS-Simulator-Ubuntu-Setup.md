@@ -9,7 +9,7 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
 * `sudo apt-get install sumo sumo-tools sumo-doc`
 * **_TEST:_** Open the SUMO GUI and examples can be found under docs/examples
 
-# OMNeT++ / Vehicles in Network Simulation (Veins)
+# OMNeT++
 * Download Links [Event Based Simulator (OMNeT++)](https://omnetpp.org/download/)
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
 * Add prerequisite packages 
@@ -30,7 +30,7 @@ directory and add a line something like this:
    * `cd samples/aloha`
    * `./aloha`
 * Start `omnetpp` or add to the desktop 
-   * 'make install-menu-item` 
+   * `make install-menu-item` 
    * `make install-desktop-icon`
 * If you encounter this message, choose 
    * `Project > Properties > C/C++ Build > Tool Chain Editor` `> Current toolchain > GCC for OMNeT++.`
@@ -38,7 +38,13 @@ directory and add a line something like this:
 # Recompiling Omnet++
 * Recompile everything - Change the OMNeT++ directory and edit the configure.user `./configure` `make cleanall` & `make`
 * Recompile a single library - `make clean` & `make`
-*
+
+# Vehicles in Network Simulation (Veins)
+* (Veins download)[https://veins.car2x.org/tutorial/]
+* Start SUMO 
+* Start Omnetp++ Run `omnetpp`
+* Import the veins project by selecting `ile > Import > General: Existing Projects into Workspace`
+* Build project `Project > Build All`
 
 
 
