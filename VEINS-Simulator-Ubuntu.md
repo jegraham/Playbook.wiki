@@ -17,11 +17,7 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
   * `sudo apt-get install build-essential clang lld gdb bison flex perl \ python3 python3-pip qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools \ libqt5opengl5-dev libxml2-dev zlib1g-dev doxygen graphviz` 
   * `sudo apt-get install osgearth libosgearth-dev`
   * `sudo apt-get install libopenscenegraph-dev`
-
-
-
-
-
+  * `sudo apt-get install mpi-default-dev`
 * Set the environment path 
    * `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
 * To set the environment variables permanently, edit .profile or .zprofile in your home
@@ -30,10 +26,14 @@ directory and add a line something like this:
 * Configure `./configure`
 * Install any missing files, first install required swig, python, python3-posix-ipc, libopenscenegraph-dev
 * Complete the build by making `make` in order to take advantage of multiple processor cores `make -j8` can be used.
-* Verify the install `cd samples/aloha` then `./aloha`
-* Start `omnetpp` or add to the desktop 'make install-menu-item` & `make install-desktop-icon`
-* If you encounter this message, choose `Project > Properties > C/C++ Build > Tool Chain Editor`
-`> Current toolchain > GCC for OMNeT++.`
+* Verify the install 
+   * `cd samples/aloha`
+   * `./aloha`
+* Start `omnetpp` or add to the desktop 
+   * 'make install-menu-item` 
+   * `make install-desktop-icon`
+* If you encounter this message, choose 
+   * `Project > Properties > C/C++ Build > Tool Chain Editor` `> Current toolchain > GCC for OMNeT++.`
 
 # Recompiling Omnet++
 * Recompile everything - Change the OMNeT++ directory and edit the configure.user `./configure` `make cleanall` & `make`
