@@ -1,5 +1,5 @@
 
-# Install Sumo 1.2.0 or Latest (1.14)
+# Install Simulation of Urban MObility (SUMO) 1.2.0 or Latest (1.14)
 * [Download Links SUMO](https://sumo.dlr.de/docs/Downloads.php)
 * `sudo add-apt-repository ppa:sumo/stable`
 * `sudo apt-get update`
