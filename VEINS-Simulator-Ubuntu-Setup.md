@@ -18,6 +18,10 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
   * `sudo apt-get install osgearth libosgearth-dev`
   * `sudo apt-get install libopenscenegraph-dev`
   * `sudo apt-get install mpi-default-dev`
+  * `sudo apt-get install build-essential gcc g++ bison flex perl tcl-dev tk-dev blt libxml2-dev zlib1g-dev default-jre doxygen graphviz openmpi-bin libopenmpi-dev libpcap-dev autoconf automake libtool libproj-dev libgdal1-dev libfox-1.6-dev libxerces-c-dev `
+  * `sudo add-apt-repository ppa:rock-core/qt4`
+  * `sudo apt -f install`
+  * `sudo apt install libpq-dev gdal-bin libgdal-dev`
 * Set the environment path 
    * `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
 * To set the environment variables permanently, edit .profile or .zprofile in your home
