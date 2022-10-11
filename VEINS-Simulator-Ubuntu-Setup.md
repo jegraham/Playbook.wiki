@@ -55,6 +55,19 @@ directory and add a line something like this:
 * Import the veins project by selecting `ile > Import > General: Existing Projects into Workspace`
 * Build project `Project > Build All`
 
+# Starting a Project
+_*** Start SUMO. The command can also be used for this `~/Desktop/0-Simulators_Research/0-Simulators/Veins/veins-veins-5.2/sumo-launchd.py -vv -c <Sumo location>/bin/sumo.exe`**_
+_**C:\Users\graha\Downloads\veins-master\veins-master\sumo-launchd.py -vv -c C:\Users\graha\Downloads\sumo-win64extra-1.8.0\sumo-1.8.0\bin\sumo.exe**_
 
+_**Open the project in OMNeTT++, Open MingMW and run omnetpp**_
+_**C:\Users\graha\Downloads\omnetpp-5.6.2-src-windows\omnetpp-5.6.2\mingenv.cmd**_
+
+_**Gather the OSM Map**_
+_**Convert the OSM File --osm-files /src/Orlando.osm --output-file Orlando.net.xml --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.guess-signals --tls.discard-simple --tls.join**_
+_**Create Random Trips randomTrips.py -n Orlando.net.xml -e 1000 -o Orlando.trips.xml**_
+_**Create Routes duarouter -n Orlando.net.xml --route-files Orlando.trips.xml -o Orlando.rou.xml --ignore-errors**_
+_**Create or copy the SUMO configuration folder cfg.sumo**_
+_**You can convert your .osm to poly [here.](https://github.com/xobx-cherif/Sumo-OpenStreetMap/blob/master/README.md)**_
+_**Workspace Location C:\Users\graha\Downloads\veins-5.1\veins-veins-5.1\examples\veins**_
 
 
