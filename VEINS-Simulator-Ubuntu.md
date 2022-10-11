@@ -8,6 +8,24 @@
 
 # OMNeT++ / Vehicles in Network Simulation (Veins)
 * Download Links [Event Based Simulator (OMNeT++)](https://omnetpp.org/download/)
-* [Installation Guide (Page 8, 17)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
-* Set the environment path `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64` & `source setenv`
+* [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
+* Set the environment path `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
+* To set the environment variables permanently, edit .profile or .zprofile in your home
+directory and add a line something like this:
+`[ -f "$HOME/omnetpp-6.0/setenv" ] && source "$HOME/omnetpp-6.0/setenv"`
+* Configure `./configure`
+* Install any missing files, first install required swig, python, python3-posix-ipc, libopenscenegraph-dev
+* Complete the build by making `make` in order to take advantage of multiple processor cores `make -j8` can be used.
+* Verify the install `cd samples/aloha` then `./aloha`
+* Start `omnetpp` or add to the desktop 'make install-menu-item` & `make install-desktop-icon`
+* If you encounter this message, choose `Project > Properties > C/C++ Build > Tool Chain Editor`
+`> Current toolchain > GCC for OMNeT++.`
+
+# Recompiling Omnet++
+* Recompile everything - Change the OMNeT++ directory and edit the configure.user `./configure` `make cleanall` & `make`
+* Recompile a single library - `make clean` & `make`
+*
+
+
+
 
