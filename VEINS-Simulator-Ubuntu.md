@@ -4,6 +4,6 @@
 * `sudo add-apt-repository ppa:sumo/stable`
 * `sudo apt-get update`
 * `sudo apt-get install sumo sumo-tools sumo-doc`
-* **TEST: ** Open the SUMO GUI and examples can be found under docs/examples
+* **TEST:** Open the SUMO GUI and examples can be found under docs/examples
 
 # OMNeT++ 
