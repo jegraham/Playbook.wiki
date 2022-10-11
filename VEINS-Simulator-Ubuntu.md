@@ -9,6 +9,9 @@
 # OMNeT++ / Vehicles in Network Simulation (Veins)
 * Download Links [Event Based Simulator (OMNeT++)](https://omnetpp.org/download/)
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
+* Add prerequisite packages 
+  * `sudo apt-get update`
+
 * Set the environment path `cd ~/Desktop/1-Simulator_Research/0-Simulators/Omnet++/omnetpp-6.0-linux-x86_64/omnetpp-6.0` & `source setenv`
 * To set the environment variables permanently, edit .profile or .zprofile in your home
 directory and add a line something like this:
