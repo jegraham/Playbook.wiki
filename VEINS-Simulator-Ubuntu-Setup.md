@@ -40,8 +40,13 @@ directory and add a line something like this:
    * `Project > Properties > C/C++ Build > Tool Chain Editor` `> Current toolchain > GCC for OMNeT++.`
 
 # Recompiling Omnet++
-* Recompile everything - Change the OMNeT++ directory and edit the configure.user `./configure` `make cleanall` & `make`
-* Recompile a single library - `make clean` & `make`
+* Recompile everything - Change the OMNeT++ directory and edit the configure.user 
+  * `./configure` 
+  * `make cleanall` 
+  * `make`
+* Recompile a single library 
+  * `make clean`
+  * `make`
 
 # Vehicles in Network Simulation (Veins)
 * [Veins download](https://veins.car2x.org/tutorial/)
