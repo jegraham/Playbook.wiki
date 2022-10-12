@@ -9,7 +9,7 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
 * `sudo apt-get install sumo sumo-tools sumo-doc`
 * **_TEST:_** Open the SUMO GUI and examples can be found under docs/examples
 
-# OMNeT++
+#  The Objective Modular Network Testbed (OMNeT++)
 * Download Links [Event Based Simulator (OMNeT++)](https://omnetpp.org/download/)
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
 * Add prerequisite packages 
@@ -56,8 +56,13 @@ directory and add a line something like this:
 * Build project `Project > Build All`
 
 # Starting a Project
-_*** Start SUMO. The command can also be used for this `~/Desktop/0-Simulators_Research/0-Simulators/Veins/veins-veins-5.2/sumo-launchd.py -vv -c <Sumo location>/bin/sumo.exe`**_
+_*** Start SUMO. The command can also be used for this `Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/bin/veins_launchd.py -vv -c <Sumo location>/bin/sumo.exe`**_
+
+*** 
+
 _**C:\Users\graha\Downloads\veins-master\veins-master\sumo-launchd.py -vv -c C:\Users\graha\Downloads\sumo-win64extra-1.8.0\sumo-1.8.0\bin\sumo.exe**_
+
+
 
 _**Open the project in OMNeTT++, Open MingMW and run omnetpp**_
 _**C:\Users\graha\Downloads\omnetpp-5.6.2-src-windows\omnetpp-5.6.2\mingenv.cmd**_
