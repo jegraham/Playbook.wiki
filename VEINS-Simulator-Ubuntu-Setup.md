@@ -56,21 +56,16 @@ directory and add a line something like this:
 * Build project `Project > Build All`
 
 # Starting a Project
-_*** Start SUMO. The command can also be used for this 
-   * Sumo CLI ** Permissions may need to be granted to files **
+* Start SUMO. The command can also be used for this 
+   * Sumo CLI _**Permissions may need to be granted to files**_
        * OLD Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo`
        * NEW Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/bin/veins_launchd -vv -c /usr/share/sumo/bin/sumo`
    * Sumo GUI `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo_gui`
 
+* Open Omnet++ via command line `omnetpp` or GUI
+
 *** 
-
-_**C:\Users\graha\Downloads\veins-master\veins-master\sumo-launchd.py -vv -c C:\Users\graha\Downloads\sumo-win64extra-1.8.0\sumo-1.8.0\bin\sumo.exe**_
-
-
-
-_**Open the project in OMNeTT++, Open MingMW and run omnetpp**_
-_**C:\Users\graha\Downloads\omnetpp-5.6.2-src-windows\omnetpp-5.6.2\mingenv.cmd**_
-
+## Additional Notes and Commands
 _**Gather the OSM Map**_
 _**Convert the OSM File --osm-files /src/Orlando.osm --output-file Orlando.net.xml --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.guess-signals --tls.discard-simple --tls.join**_
 _**Create Random Trips randomTrips.py -n Orlando.net.xml -e 1000 -o Orlando.trips.xml**_
