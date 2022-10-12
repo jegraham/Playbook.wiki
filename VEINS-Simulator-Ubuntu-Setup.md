@@ -56,7 +56,11 @@ directory and add a line something like this:
 * Build project `Project > Build All`
 
 # Starting a Project
-_*** Start SUMO. The command can also be used for this `Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/bin/veins_launchd.py -vv -c <Sumo location>/bin/sumo.exe`**_
+_*** Start SUMO. The command can also be used for this 
+   * Sumo CLI ** Permissions may need to be granted to files **
+       * OLD Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo`
+       * NEW Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/bin/veins_launchd -vv -c /usr/share/sumo/bin/sumo`
+   * Sumo GUI `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo_gui`
 
 *** 
 
