@@ -2,14 +2,14 @@
 Instructions to configure a dual boot setup on a Windows System are found [here](https://linuxconfig.org/how-to-install-ubuntu-20-04-alongside-windows-10-dual-boot)
 
 
-# Install Simulation of Urban MObility (SUMO) 1.2.0 or Latest (1.14)
+## Install Simulation of Urban MObility (SUMO) 1.2.0 or Latest (1.14)
 * [Download Links SUMO](https://sumo.dlr.de/docs/Downloads.php)
 * `sudo add-apt-repository ppa:sumo/stable`
 * `sudo apt-get update`
 * `sudo apt-get install sumo sumo-tools sumo-doc`
 * **_TEST:_** Open the SUMO GUI and examples can be found under docs/examples
 
-#  The Objective Modular Network Testbed (OMNeT++)
+##  The Objective Modular Network Testbed (OMNeT++)
 * Download Links [Event Based Simulator (OMNeT++)](https://omnetpp.org/download/)
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
 * Add prerequisite packages 
@@ -39,7 +39,7 @@ directory and add a line something like this:
 * If you encounter this message, choose 
    * `Project > Properties > C/C++ Build > Tool Chain Editor` `> Current toolchain > GCC for OMNeT++.`
 
-# Recompiling Omnet++
+### Recompiling Omnet++
 * Recompile everything - Change the OMNeT++ directory and edit the configure.user 
   * `./configure` 
   * `make cleanall` 
@@ -48,7 +48,7 @@ directory and add a line something like this:
   * `make clean`
   * `make`
 
-# Vehicles in Network Simulation (Veins)
+## Vehicles in Network Simulation (Veins)
 * [Veins download](https://veins.car2x.org/tutorial/)
 * Start SUMO 
 * Start Omnetp++ Run `omnetpp`
