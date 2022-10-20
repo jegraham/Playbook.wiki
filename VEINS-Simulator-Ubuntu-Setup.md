@@ -52,8 +52,13 @@ directory and add a line something like this:
 * [Veins download](https://veins.car2x.org/tutorial/)
 * Start SUMO 
 * Start Omnetp++ Run `omnetpp`
-* Import the veins project by selecting `ile > Import > General: Existing Projects into Workspace`
+* Import the veins project by selecting `file > Import > General: Existing Projects into Workspace`
 * Build project `Project > Build All`
+
+## Additional Projects and Packages
+* Import the additional projects and packages by selecting `file > Import > General: Existing Projects into Workspace`
+* Build project `Project > Build All`
+
 
 # Starting a Project
 * Start SUMO. The command can also be used for this 
