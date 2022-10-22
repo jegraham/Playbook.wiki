@@ -14,7 +14,10 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
 * [Installation Guide (Page 8, 17, Additional packages page 22)](https://doc.omnetpp.org/omnetpp/InstallGuide.pdf)
 * Add prerequisite packages 
   * `sudo apt-get update`
-  * 
+  * `sudo apt-get install software-properties-common`
+`sudo apt-add-repository universe`
+`sudo apt-get update`
+`sudo apt-get install python-pip`
   * `sudo apt-get install build-essential clang lld gdb bison flex perl \ python3 python3-pip qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools \ libqt5opengl5-dev libxml2-dev zlib1g-dev doxygen graphviz` 
   * `sudo apt-get install osgearth libosgearth-dev`
   * `sudo apt-get install libopenscenegraph-dev`
