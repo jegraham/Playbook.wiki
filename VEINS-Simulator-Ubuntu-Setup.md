@@ -15,15 +15,15 @@ Instructions to configure a dual boot setup on a Windows System are found [here]
 * Add prerequisite packages 
   * `sudo apt-get update`
   * `sudo apt-get install software-properties-common`
-`sudo apt-add-repository universe`
-`sudo apt-get update`
-`sudo apt-get install python-pip`
+  * `sudo apt-add-repository universe`
+  * `sudo apt-get update`
+  * `sudo apt-get install python-pip`
+
   * `sudo apt-get install build-essential clang lld gdb bison flex perl \ python3 python3-pip qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools \ libqt5opengl5-dev libxml2-dev zlib1g-dev doxygen graphviz` 
   * `sudo apt-get install osgearth libosgearth-dev`
   * `sudo apt-get install libopenscenegraph-dev`
   * `sudo apt-get install mpi-default-dev`
   * `sudo apt-get install build-essential gcc g++ bison flex perl tcl-dev tk-dev blt libxml2-dev zlib1g-dev default-jre doxygen graphviz openmpi-bin libopenmpi-dev libpcap-dev autoconf automake libtool libproj-dev libgdal1-dev libfox-1.6-dev libxerces-c-dev `
-  * `sudo add-apt-repository ppa:rock-core/qt4`
   * `sudo apt -f install`
   * `sudo apt install libpq-dev gdal-bin libgdal-dev`
 * Set the environment path 
