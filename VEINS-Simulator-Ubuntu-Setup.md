@@ -40,6 +40,9 @@ directory and add a line something like this:
 * Start `omnetpp` or add to the desktop 
    * `make install-menu-item` 
    * `make install-desktop-icon`
+* Change the mode
+   * ` make MODE=release`
+   * ` make MODE=debug`
 * If you encounter this message, choose 
    * `Project > Properties > C/C++ Build > Tool Chain Editor` `> Current toolchain > GCC for OMNeT++.`
 
