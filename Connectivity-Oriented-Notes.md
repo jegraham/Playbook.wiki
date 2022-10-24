@@ -21,7 +21,7 @@
 
 # Setup 
 * Simulator Installation and Configuration: [Steps Here](https://github.com/jegraham/Playbook/wiki/VEINS-Simulator-Ubuntu-Setup)
-* Import the [Project Files](https://github.com/MohaiminEhsan/Priority-Based-Resource-Allocation) to source information 
+* Import the [Project Files](https://github.com/jegraham/Playbook/wiki/Connectivity-Oriented-Notes#resource-information) to source information 
 
 
 # Troubleshooting 
