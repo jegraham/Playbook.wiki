@@ -25,5 +25,5 @@
 * _**MakeFile Errors**_
     * Conduct a `make clean` on the Omnet++ install location and a clean & rebuild on the project in the running Omnet++.
 
-* _**veins.h file unknown **_
+* _**veins.h file unknown**_
     * Copy the veins.h from the file structure (or original file structure) and paste into the Omnet++ veins.h file. Clean and rebuild the project. 
