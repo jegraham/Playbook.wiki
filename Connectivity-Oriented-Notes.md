@@ -32,7 +32,7 @@
     *  Copy the BaseMacLayer.h from the original file directory into the Omnet++ environment. `make clean`, In Omnet++ Clean, Clean NED Files, Rebuild
 
 * _**Description Resource Path Location	Type make[1]: *** [Makefile:120: ../out/clang-release/src/clusterAlgrithms/DBSCAN.o] Error 2	myProject C/C++ Problem**_
-    *  Copy the DBSCAN.h from the original file directory into the Omnet++ environment. `make clean`, In Omnet++ Clean, Clean NED Files, Rebuild
+    *  
 
 * _**Description Resource Path	Location Type make: *** [Makefile:36: all] Error 2 veins		 	C/C++ Problem**_
    * 
