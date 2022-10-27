@@ -14,6 +14,12 @@
 * Simulator Installation and Configuration: [Steps Here](https://github.com/jegraham/Playbook/wiki/VEINS-Simulator-Ubuntu-Setup)
 * Import the [Project Files](https://github.com/MohaiminEhsan/Priority-Based-Resource-Allocation) to source information 
 
+# Upgrade to Omnet 6.x
+* Open Project in 6.x
+* Paste File BasePhysLayer.ned into the Omnetpp `veins-cdt/src/veins/base/physLayer/BasePhysLayer.ned`
+* 
+
+
 
 # Troubleshooting 
 * _**Type Declarations are not needed with imports, try invoking the message compiler in legacy (4.x) mode using --msg4 option.**_
