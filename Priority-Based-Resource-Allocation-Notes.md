@@ -3,7 +3,6 @@
 
 # Architecture Diagram
 [Terastructure](https://app.terrastruct.com/diagrams/277976814) ---README CONVERTER
-[YWorks](https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/jegraham/f0054e80356e1120dc6c803f3ecde5c0/raw/bd19e81e1edfc508ff531dd0cd35c79228c83714/Priority)--uml diagram
 
 # Requirements 
 * Veins 5.0 
