@@ -12,6 +12,9 @@
 
 3. ISO for VM Available - Reach out to Penghan 
 
+# Architecture Diagram
+[Basic Architecture Diagram]()
+
 # Requirements 
 * Veins 5.2 
 * Omnet++ 6
