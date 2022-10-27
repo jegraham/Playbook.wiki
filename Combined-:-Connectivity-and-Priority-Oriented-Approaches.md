@@ -14,5 +14,5 @@
 # Work Steps 
 1. Install and Configure environment for Priority and Connectivity Works 
 2. Upgrade Prioity-Oriented Approach to Omnetpp 6.0.x as --msg4 is no longer supported in Omnetpp 6+ (Only supports --msg6). 
-    a) Make changes to the src/veins/modules/applications/traci/TraCIDemo11Message.msg file
+     a. Make changes to the `src/veins/modules/applications/traci/TraCIDemo11Message.msg` file
 3. 
