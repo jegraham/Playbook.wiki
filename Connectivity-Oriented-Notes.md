@@ -13,7 +13,7 @@
 3. ISO for VM Available - Reach out to Penghan 
 
 # Architecture Diagram
-[Basic Architecture Diagram]()
+[Architecture Diagram](https://app.terrastruct.com/diagrams/277976814)
 
 # Requirements 
 * Veins 5.2 
