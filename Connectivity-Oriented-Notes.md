@@ -39,6 +39,3 @@
 
 * _**Description Resource Path	Location Type make: *** [Makefile:36: all] Error 2 veins		 	C/C++ Problem**_
    * 
-
-
-* 
