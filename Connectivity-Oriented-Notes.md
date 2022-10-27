@@ -39,3 +39,15 @@
 
 * _**Description Resource Path	Location Type make: *** [Makefile:36: all] Error 2 veins		 	C/C++ Problem**_
    * 
+
+* _**'EthernetSignal': unknown base class 'Classname' **_
+  * Copy the default inet import statements to the problematic inet or verify that the file being imported is in the file path of the specified.
+  * Moved the PhysicalLayer Folder from Environment up to the inet folder (Better then adding environment. to the import and package error lines)
+  *  Rebuild once the import commands are corrected.
+
+
+
+
+
+
+
