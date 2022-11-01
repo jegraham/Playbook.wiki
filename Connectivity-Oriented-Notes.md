@@ -11,6 +11,11 @@
 * [My Project (4)](https://brocku-my.sharepoint.com/personal/pyan_brocku_ca/Documents/Attachments/myProject%284%29.zip)
 
 3. ISO for VM Available - Reach out to Penghan 
+* sudo su
+* export PATH=/home/omnetpp-6.0pre11/bin:$PATH
+* omnetpp
+* python 'home/paul/Downloads/veins-5.2/veins-veins-5.2/sumo-launchd.py' -vv -c '/usr/bin/sumo-gui'
+* Run the configuration from Simu5G/
 
 # Architecture Diagram
 [Architecture Diagram](https://app.terrastruct.com/diagrams/277976814)
