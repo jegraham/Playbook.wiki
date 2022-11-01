@@ -15,7 +15,7 @@
 * `export PATH=/home/omnetpp-6.0pre11/bin:$PATH`
 * `omnetpp`
 * `python 'home/paul/Downloads/veins-5.2/veins-veins-5.2/sumo-launchd.py' -vv -c '/usr/bin/sumo-gui'`
-* Run the configuration from `Simu5G/simulations/cars/omnetpp.ini`
+* Run the configuration from `Simu5G/simulations/NR/cars/omnetpp.ini`
 
 # Architecture Diagram
 [Architecture Diagram](https://app.terrastruct.com/diagrams/277976814)
