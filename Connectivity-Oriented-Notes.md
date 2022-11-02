@@ -12,7 +12,7 @@
 
 3. ISO for VM Available - Reach out to Penghan 
 * `sudo su`
-* `export PATH=/home/omnetpp-6.0pre11/bin:$PATH`
+* `export PATH=/home/omnetpp-6.0pre11/bin:$PATH` OR `export PATH=/home/girl-boss/Desktop/Simulator_Files/Omnetpp/omnetpp-6.0-linux-x86_64/omnetpp-6.0/bin:$PATH`
 * `omnetpp`
 * `python 'home/paul/Downloads/veins-5.2/veins-veins-5.2/sumo-launchd.py' -vv -c '/usr/bin/sumo-gui'`
 * Run the configuration from `Simu5G/simulations/NR/cars/omnetpp.ini`
@@ -32,12 +32,14 @@
 * Import the [Project Files](https://github.com/jegraham/Playbook/wiki/Connectivity-Oriented-Notes#resource-information) to source information 
 
 
-sudo apt install build-essential dkms linux-headers-$(uname -r)
-sudo apt-get install build-essential cland lld gdb bison flex perl python3 python3-pip qtbase5-dev qtchoser qt5-qmake qtbase5-dev-tools
-python3 -m pip install --user --upgrade numpy pandas matplotlib scipy seaborn posix_ipc
+`sudo apt install build-essential dkms linux-headers-$(uname -r)`
+`sudo apt-get install build-essential cland lld gdb bison flex perl python3 python3-pip qtbase5-dev qtchoser qt5-qmake qtbase5-dev-tools`
+`python3 -m pip install --user --upgrade numpy pandas matplotlib scipy seaborn posix_ipc`
 
--m -u Qtenv ............Get full command from VM 
+`-m -u Qtenv -n ../../../emulation:../..:../../../src:../../../../inet-4.3.2-src/inet4.3/src:../../../../inet-4.3.2-src/inet4.3/examples:../../../../inet-4.3.2-src/inet4.3/tutorials:../../../../inet-4.3.2-src/inet4.3/showcases:../../../../veins-5.2/veins-veins-5.2/examples/veins:../../../../veins-5.2/veins-veins-5.2/src/veins -x inet.emulation;inet.showcases.visualizer.osg;inet.showcases.emulation;inet.clock.common;inet.clock.model;inet.visualizer.osg;inet.examples.voipstream;inet.clock.oscillator;inet.examples.emulation;inet.transportlayer.tcp_lwip;inet.applications.voipstream;inet.clock.base;inet.examples.clock;inet.transportlayer.tcp_nsc --image-path=../../../images:../../../../inet-4.3.2-src/inet4.3/images:../../../../veins-5.2/veins-veins-5.2/images -l ../../../src/simu5g -l ../../../../inet-4.3.2-src/inet4.3/src/INET -l ../../../../veins-5.2/veins-veins-5.2/src/veins --debug-on-errors=true omnetpp.ini`
 
+
+`-m -u Qtenv -n ../../../emulation:../..:../../../src:../../../../inet-4.3.2-src/inet4.3/src:../../../../inet-4.3.2-src/inet4.3/examples:../../../../inet-4.3.2-src/inet4.3/tutorials:../../../../inet-4.3.2-src/inet4.3/showcases:../../../../veins-5.2/veins-veins-5.2/examples/veins:../../../../veins-5.2/veins-veins-5.2/src/veins -x inet.emulation;inet.showcases.visualizer.osg;inet.showcases.emulation;inet.clock.common;inet.clock.model;inet.visualizer.osg;inet.examples.voipstream;inet.clock.oscillator;inet.examples.emulation;inet.transportlayer.tcp_lwip;inet.applications.voipstream;inet.clock.base;inet.examples.clock;inet.transportlayer.tcp_nsc --image-path=../../../images:../../../../inet-4.3.2-src/inet4.3/images:../../../../veins-5.2/veins-veins-5.2/images -l ../../../src/simu5g -l ../../../../inet-4.3.2-src/inet4.3/src/INET -l ../../../../veins-5.2/veins-veins-5.2/src/veins --debug-on-errors=true omnetpp.ini`
 
 
 
