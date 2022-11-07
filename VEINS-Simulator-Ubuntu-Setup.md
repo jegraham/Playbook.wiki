@@ -70,10 +70,11 @@ directory and add a line something like this:
 # Starting a Project
 * Start SUMO. The command can also be used for this 
    * Sumo CLI _**Permissions may need to be granted to files**_
+       * THESIS Command '~/Desktop/Simulator_Files/Thesis/Connectivity_\(Simple\)/veins\(1\)/veins/bin/veins_launchd -vv -c /usr/share/sumo/bin/sumo`
        * OLD Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo`
        * NEW Command `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/bin/veins_launchd -vv -c /usr/share/sumo/bin/sumo`
    * Sumo GUI `~/Desktop/1-Simulator_Research/0-Simulators/Veins/veins-5.2/veins-veins-5.2/sumo-launchd.py -vv -c /usr/share/sumo/bin/sumo_gui`
-
+make 
 * Open Omnet++ via command line `omnetpp` or GUI
 
 *** 
