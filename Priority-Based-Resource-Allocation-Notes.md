@@ -4,6 +4,7 @@
 * **Vehicle:** Submits and receives requests to be processed
 * **Controller:** Manages fog-to-vehicle communication and resource allocation. This will update the fog of any changes to the vehicle's status and send the current request process to the vehicle from the fog. 
 * **Fog:** Receives the list of fogs and allocates requests to fogs in that ranked order to fulfill requests. If the vehicle's status changes, the fog list will be updated, and resources will be redistributed. 
+* **Prioritization:** (Pg 10/21)
 
 # Attributes
 * **Deadline of the request:** A set deadline by the vehicle that determines when the request is most significant and after the set time will no longer be required. 
