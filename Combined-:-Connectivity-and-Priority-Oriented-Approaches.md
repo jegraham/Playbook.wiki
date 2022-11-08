@@ -4,12 +4,19 @@ Dynamically cluster vehicles by mapping an urban center and time through a stoch
 Page 10/83 
 
 
+Low latency, fast connection, secure communication, and high coverage at the same time have become a challenge for V2X
+
+
 
 # Attributes 
 * **Distance:** Is the distance between a vehicle and infrastructure (e.g. cell tower).
 * **Received signal strength:** Is determined based on the exchange of messages and time.
 * **Time:** Is the vehicle's length within range.
-* **Connection Degree:** Is a vehicle's connection with it's negihbours.
+* **Connection Degree:** Is a vehicle's connection with its neighbours.
+
+* ** :** 
+* ** :**
+* ** :**
 
 # Areas of Expansion
 - Does this work in a rural setting?
