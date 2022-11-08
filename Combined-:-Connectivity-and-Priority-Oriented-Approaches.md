@@ -1,11 +1,21 @@
 # Work Summary 
-Dynamically cluster vehicles by mapping an urban center and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time.
+Dynamically cluster vehicles with the implementation of SDVN for dynamic regions and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time.
 
-Page 10/83 
 
 
 Low latency, fast connection, secure communication, and high coverage at the same time have become a challenge for V2X
 
+
+* **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
+* **Core/Center Node:**Defined to connect to either the header node and RSU simultaneously, this improves the reliability of nodes by redundancy. 
+* **Central Controller:** The node that vehicles communicate with and provides responses based on behaviour and historical data. 
+* **SDVN/Fog Supervision Model:** Is the layer between the network and software layer. It provides a connectivity assessment within the area, seeking vehicles/clusters of vehicles to compute service requests. This also implements MDP to verify and measure node connection status amongst each cluster to perform service matching. (Also summarized as SDVN + 5G + DSRC). 
+* **Region Connectivity Status:** Regular connectivity-based communication within a region and is definite, meaning mobility-based. 
+* **Region Partitioning:** 
+* **Region Ranking:** 
+* **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
+* **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
+* **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signals propagation advantages for data transmission. 
 
 
 # Attributes 
@@ -14,12 +24,8 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **Time:** Is the vehicle's length within range.
 * **Connection Degree:** Is a vehicle's connection with its neighbours.
 
-* ** :** 
-* ** :**
-* ** :**
-
 # Areas of Expansion
-- Does this work in a rural setting?
+
 
 
 
