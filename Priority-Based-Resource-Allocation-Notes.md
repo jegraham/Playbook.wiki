@@ -1,14 +1,14 @@
 # Work Summary 
  Focus on priority-queue-based hierarchical resource allocation method to control: fog, controller, and vehicles. Priorities are based on the request's deadline, distance, direction, and location. These are then assigned into a three-tier queue (high, medium, and low). The research aims to reduce the overall response time and total cost for servicing requests by granting the ability to prioritize which requests belong in which order of the queue. The queue also ensures it is always active and attempts to eliminate starvation.
 
-**Vehicle: ** Submits and receives requests to be processed
-**Controller:** Manages fog-to-vehicle communication and resource allocation. This will update the fog of any changes to the vehicle's status and send the current request process to the vehicle from the fog. 
-**Fog:** Receives the list of fogs and allocates requests to fogs in that ranked order to fulfill requests. If the vehicle's status changes, the fog list will be updated, and resources will be redistributed. 
+* **Vehicle:** Submits and receives requests to be processed
+* **Controller:** Manages fog-to-vehicle communication and resource allocation. This will update the fog of any changes to the vehicle's status and send the current request process to the vehicle from the fog. 
+* **Fog:** Receives the list of fogs and allocates requests to fogs in that ranked order to fulfill requests. If the vehicle's status changes, the fog list will be updated, and resources will be redistributed. 
 
 # Attributes
-**Deadline of the request:** A set deadline by the vehicle that determines when the request is most significant and after the set time will no longer be required. 
-**Distance:** This is the euclidean distance between the car and roadside units. This value is dynamic as the vehicles are constantly moving. 
-**Connection:** Strength of the connection between V2R. The stronger the signal, the higher the priority. This will use the received signal strength indicator (RSSI) to detect. 
+* **Deadline of the request:** A set deadline by the vehicle that determines when the request is most significant and after the set time will no longer be required. 
+* **Distance:** This is the euclidean distance between the car and roadside units. This value is dynamic as the vehicles are constantly moving. 
+* **Connection:** Strength of the connection between V2R. The stronger the signal, the higher the priority. This will use the received signal strength indicator (RSSI) to detect. 
 
 # Areas of Expansion
 - Implement more communication styles (5G, Wi-FI, Cellular, etc.)
