@@ -1,3 +1,16 @@
+# Work Summary 
+ Focus on priority-queue-based hierarchical resource allocation method to control: fog, controller, and vehicles. Priorities are based on the request's deadline, distance, direction, and location. These are then assigned into a three-tier queue (high, medium, and low). The research aims to reduce the overall response time and total cost for servicing requests by granting the ability to prioritize which requests belong in which order of the queue. The queue also ensures it is always active and attempts to eliminate starvation.
+
+
+Controller: Manages fog-to-vehicle communication and resource allocation 
+Fog: Receives the list of fogs and message 
+
+# Areas of Expansion
+- Implement more communication styles (5G, Wi-FI, Cellular, etc.)
+- Implement considerations for speed? 
+- Identification of shadows, route loss, time, jamming, and other interferences?
+
+
 # Resource Information 
 [Link ](https://github.com/MohaiminEhsan/Priority-Based-Resource-Allocation) to source information 
 
