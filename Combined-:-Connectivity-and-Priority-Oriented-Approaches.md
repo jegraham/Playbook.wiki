@@ -1,3 +1,14 @@
+# Work Summary 
+
+
+# Attributes 
+
+
+# Areas of Expansion
+
+
+
+
 # Overview
 * [Architecture Diagram and Overviews](https://app.terrastruct.com/diagrams/277976814) `--> Convert to Readme`
 * [Initial Environment Setup](https://github.com/jegraham/Playbook/wiki/VEINS-Simulator-Ubuntu-Setup)
