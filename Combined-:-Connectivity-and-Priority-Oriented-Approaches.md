@@ -1,11 +1,13 @@
 # Work Summary 
-
+Dynamically cluster vehicles by mapping an urban center and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems.  
 
 # Attributes 
-
+* ****
+* ****
+* ****
 
 # Areas of Expansion
-
+- Does this work in a rural setting?
 
 
 
