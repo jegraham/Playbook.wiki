@@ -1,10 +1,11 @@
 # Work Summary 
-Dynamically cluster vehicles by mapping an urban center and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems.  
+Dynamically cluster vehicles by mapping an urban center and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, implements the attributes to cluster and determine patterns over time dynamically.
 
 # Attributes 
-* ****
-* ****
-* ****
+* **Distance:** Is the distance between a vehicle and infrastructure (e.g. cell tower).
+* **Received signal strength:** Is determined based on the exchange of messages and time.
+* **Time:** Is the vehicle's length within range.
+* **Connection Degree:** Is a vehicle's connection with it's negihbours.
 
 # Areas of Expansion
 - Does this work in a rural setting?
