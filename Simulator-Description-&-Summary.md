@@ -12,9 +12,9 @@ It is an object-oriented modular discrete event network simulation framework. It
 
 [Omnet++ Tutorials](https://docs.omnetpp.org/tutorials/tictoc/part1/)
 
-* **omnetpp.ini** Describes the configuration parameters (boolean, string, numeric, XML data trees, which may also be described in NED files. The network is commonly specified in this file e.g. `[General] network = Network`
-* **Network Description File (NED)** Describes the structure (gates, parameters, etc.) of the simulation model in the [NED language](https://doc.omnetpp.org/omnetpp/manual/index.html#cha:ned-lang), including simple modules, connections, and assembly. NED lets the user declare simple modules and connect and assemble them into compound modules. The user can label some compound modules as networks or self-contained simulation models. Channels are another component type whose instances can also be used in compound modules. Features include: Interfaces, Hierarchical, Component-Based, Inheritance, Packages, Inner types, Metadata annotations. Gates may also be referred to as ports in this section.
-* **C Files/Simple Modules (cc/h)** These files generate (o) files.
+* **omnetpp.ini** Describes the configuration parameters (boolean, string, numeric, XML data trees, which may also be described in NED files. The network is commonly specified in this file, e.g. `[General] network = Network`
+* **Network Description File (NED)** Describes the structure (gates, parameters, etc.) of the simulation model in the [NED language](https://doc.omnetpp.org/omnetpp/manual/index.html#cha:ned-lang), including simple modules, connections, and assembly. NED lets the user declare simple modules and connect and assemble them into compound modules. The user can label some compound modules as networks or self-contained simulation models. Channels are another component type whose instances can also be used in compound modules. Features include: Interfaces, Hierarchical, Component-Based, Inheritance, Packages, Inner types, and Metadata annotations. Gates may also be referred to as ports in this section. Anything notated with @ defines the properties in NED and can be attached to files, modules, parameters, gates, connections, and other object/parameter values.
+* **C Files/Simple Modules (cc/h)** Define the behaviour and generate (o) files. 
 * **Message Definitions (msg)** Define a message type and add data fields to translate message definitions into full-fledged C++ classes.
 
 
