@@ -8,11 +8,17 @@ It is a simulation tool for setting up maps, networks, and configurations. For o
  **NOTE:** Not necessary to understand how SUMO works in research as it is primarily set up and supports Omnet++ connectivity. This will be important if you would like to add/modify another map (rou.xml), network (net.xml), or configuration (sumo.cfg) into the environment.
 
 # The Objective Modular Network Testbed (Omnet++) 
-It is an object-oriented modular discrete event network simulation framework. It has a generic architecture used in various domains. This is a tool for writing simulations. Well-written modules are reusable and resemble LEGO blocks.
+It is an object-oriented modular discrete event network simulation framework. It has a generic architecture used in various domains. This is a tool for writing simulations. Well-written modules are reusable and resemble LEGO blocks. Files are typically divided between `/src/` and `/simulations` folders.
+
 [Omnet++ Tutorials](https://docs.omnetpp.org/tutorials/tictoc/part1/)
 
-* **Network Description File (NED)** Describes the structure of the simulation model in the [NED language](https://doc.omnetpp.org/omnetpp/manual/index.html#cha:ned-lang), including simple modules, connections, and assembly. NED lets the user declare simple modules and connect and assemble them into compound modules. The user can label some compound modules as networks or self-contained simulation models. Channels are another component type whose instances can also be used in compound modules.
-* **C Files (cc)**
+* **omnetpp.ini** Describes the configuration parameters (boolean, string, numeric, XML data trees, which may also be described in NED files. The network is commonly specified in this file e.g. `[General] network = Network`
+* **Network Description File (NED)** Describes the structure (gates, parameters, etc.) of the simulation model in the [NED language](https://doc.omnetpp.org/omnetpp/manual/index.html#cha:ned-lang), including simple modules, connections, and assembly. NED lets the user declare simple modules and connect and assemble them into compound modules. The user can label some compound modules as networks or self-contained simulation models. Channels are another component type whose instances can also be used in compound modules. Features include: Interfaces, Hierarchical, Component-Based, Inheritance, Packages, Inner types, Metadata annotations. Gates may also be referred to as ports in this section.
+* **C Files/Simple Modules (cc/h)** These files generate (o) files.
+* **Message Definitions (msg)** Define a message type and add data fields to translate message definitions into full-fledged C++ classes.
+
+
+* **Simulation Programs** are built with Simulation Kernel and User interface to translate a msg file to C++ using opp_msgc to create a simulation executable. Then NED files are loaded dynamically when the simulation program starts.
 
 ## Omnetpp Distribution 
   * **omnetpp/**         OMNeT++ root directory
@@ -63,6 +69,9 @@ It is an object-oriented modular discrete event network simulation framework. It
       * **akaroa/**    Patch to compile akaroa on newer gcc systems
       * **topologyexport/**  Export the topology of a model in runtime
       ...
+
+# INET 
+- Component Library?
 
 # Veins 
 
