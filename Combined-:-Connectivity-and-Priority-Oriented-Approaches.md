@@ -5,7 +5,10 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 
 Low latency, fast connection, secure communication, and high coverage at the same time have become a challenge for V2X
 
-* **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is).
+* **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
+    * **Merging Clusters:** Merge two adjacent small size (<5%) clusters to improve connectivity and stability. If the clusters are close enough, the original merged cluster is deleted, and a new one is added to the total cluster.
+    * **Splitting Clusters:** Split large and uneven-dense clusters using k-means. 
+    * **Region/Connecitivyt Ranking:** 
 
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
@@ -14,7 +17,6 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **SDVN/Fog Supervision Model:** Is the layer between the network and software layer. It provides a connectivity assessment within the area, seeking vehicles/clusters of vehicles to compute service requests. This also implements MDP to verify and measure node connection status amongst each cluster to perform service matching. (Also summarized as SDVN + 5G + DSRC). 
 * **Region Connectivity Status:** Regular connectivity-based communication within a region and is definite, meaning mobility-based. 
 * **Region Partitioning:** 
-* **Region Ranking:** 
 * **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
 * **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
 * **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signal propagation advantages for data transmission. 
@@ -24,7 +26,7 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
 
-Pg 31/83
+Pg 36/83
 
 
 # Attributes 
