@@ -8,12 +8,12 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
     * **Merging Clusters:** Merge two adjacent small size (<5%) clusters to improve connectivity and stability. If the clusters are close enough, the original merged cluster is deleted, and a new one is added to the total cluster.
     * **Splitting Clusters:** Split large and uneven-dense clusters using k-means. 
-    * **Region/Connecitivyt Ranking:** 
+    * **Region/Connectivity Ranking:** considers the distance, time, RSSI, and cluster centrality parameters to weight and rank the cluster connectivity. The higher the number, the better the connectivity and generally picks out the best clusters. The optimal clusters will show high performance and connectivity throughout various timestamps.
 
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
 * **Core/Center Node:** Defined to connect to either the header node and RSU simultaneously, this improves the reliability of nodes by redundancy. 
-* **Central Controller:** The node that vehicles communicate with and provides responses based on behaviour and historical data. 
+* **Central Fog Controller:** The node that vehicles communicate with and provides responses based on behaviour and historical data. This can connect directly to the cloud. 
 * **SDVN/Fog Supervision Model:** Is the layer between the network and software layer. It provides a connectivity assessment within the area, seeking vehicles/clusters of vehicles to compute service requests. This also implements MDP to verify and measure node connection status amongst each cluster to perform service matching. (Also summarized as SDVN + 5G + DSRC). 
 * **Region Connectivity Status:** Regular connectivity-based communication within a region and is definite, meaning mobility-based. 
 * **Region Partitioning:** 
@@ -26,7 +26,7 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
 
-Pg 36/83
+Pg 41/83
 
 
 # Attributes 
