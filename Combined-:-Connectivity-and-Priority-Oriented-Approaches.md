@@ -5,6 +5,8 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 
 Low latency, fast connection, secure communication, and high coverage at the same time have become a challenge for V2X
 
+* **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is).
+
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
 * **Core/Center Node:** Defined to connect to either the header node and RSU simultaneously, this improves the reliability of nodes by redundancy. 
@@ -21,11 +23,24 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **Fog/Region Selection:** Clustering vehicles with K-Means and DB-Scan algorithms. This requires an estimated future position (linear regression), RSU time, Received Signal Strength Indication (RSSI), and average vertex degree.
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
+
+Pg 31/83
+
+
 # Attributes 
 * **Distance:** Is the distance between a vehicle and infrastructure (e.g. cell tower).
 * **Received signal strength:** Is determined based on the exchange of messages and time.
 * **Time:** Is the vehicle's length within range.
 * **Connection Degree:** Is a vehicle's connection with its neighbours.
+
+
+# Calculations & Algorithms
+* **Linear Regression for Distance:** Euclidean distance between V2V and V2R every 10 seconds. Also calculates linear regression & velocity equation for vehicle speed & saved past position --> Determine the direction of the vehicle (right 0 degrees, front 90 degrees, left 180 degrees, rear 270 degrees).
+* **RSSI** in the receiver is always negative; the smaller the value, the higher the sensitivity. The sender will always be positive, and the higher the number, the higher the power. 
+* **Estimated Time in Communication Range:** Calculates the dwell time within a signal coverage and includes location, velocity, and time. 
+* **Connection Degree:** Monitors the connectable devices within the communication range by counting the broadcasted messages to neighbouring devices at each time segment. 
+
+
 
 # Areas of Expansion
 
