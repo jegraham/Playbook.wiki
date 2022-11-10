@@ -17,12 +17,13 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 * **Transition Discounts:** Future iterations dealing with the expected total discount reward.
 * **Policies:** Implements Markov policy.The MDP model uses optimal actions based on conditional transition probabilities to obtain The optimal policy, which optimistically estimates the connectivity transfer metric in the clustering algorithm
 * **Fog Estimation:** Inductive greedy search process based on Bellman's optimal principle to determine the best strategy for subsequent decisions based on the initial state and decision. The algorithm searches the given reward matrix for the optimal convergence approach.
+* **Region-based Connectivity Ranking Strategy:** Uses the metrics ranking and ratio to assess the model based on the transmission and MDP model performance. Compares the best and worst clusters. The clusters in the top category show high connectivity, strong signals, stability, and abundant connection resources. The Ratio evaluates how the clusters’ connectivity changes in the future.
 
 * **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
 * **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
 * **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signal propagation advantages for data transmission. 
 * **MDP Short-term Communication Prediction:** Relies on the connectivity history of vehicles and infrastructure to determine connectivity. This is improved by adding a clustering classification and rating.
-* **Fog Management Policy:** Maps the MDP model to define regions to perform an evaluation of regional connectivity predictions
+* **Fog Management Policy:** Maps the MDP model to define regions to perform an evaluation of regional connectivity predictions. 
 * **Fog/Region Selection:** Clustering vehicles with K-Means and DB-Scan algorithms. This requires an estimated future position (linear regression), RSU time, Received Signal Strength Indication (RSSI), and average vertex degree.
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
