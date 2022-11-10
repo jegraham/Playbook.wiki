@@ -44,14 +44,22 @@ This page will give descriptions of the Simulator Components and how each compon
       * **omnetpp/**     Python package name
         * **scave/**     Python API for result analysis
 	...
-    test/          Regression test suite
-      core/        tests for the simulation library
-      anim/        tests for graphics and animation
-      dist/        tests for the built-in distributions
-      makemake/    tests for opp_makemake
+    * **test/**          Regression test suite
+      * **core/**        tests for the simulation library
+      * **anim/**        tests for graphics and animation
+      * **dist/**        tests for the built-in distributions
+      * **makemake/**    tests for opp_makemake
       ...
-
-
+    * **ide/**           Simulation IDE
+      * **features/**    Eclipse feature definitions
+      * **plugins/**     IDE plugins (extensions to the IDE can be dropped here)
+      ...
+    * **samples/**     directories for sample simulations
+      ...
+    * **contrib/**     directory for contributed material
+      * **akaroa/**    Patch to compile akaroa on newer gcc systems
+      * **topologyexport/**  Export the topology of a model in runtime
+      ...
 
 # Veins 
 
