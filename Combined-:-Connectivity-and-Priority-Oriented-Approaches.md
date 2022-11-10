@@ -1,10 +1,10 @@
 # Work Summary 
-Dynamically cluster vehicles with the implementation of SDVN for dynamic regions and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time.
+Dynamically cluster vehicles with the implementation of SDVN for dynamic regions and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time. Results show that the more spares, the larger the clusters are to accommodate the lack in the network. The more dense the clusters, there will be as many resources are closer together.
 
-* **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
+* **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and several vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
     * **Merging Clusters:** Merge two adjacent small size (<5%) clusters to improve connectivity and stability. If the clusters are close enough, the original merged cluster is deleted, and a new one is added to the total cluster.
     * **Splitting Clusters:** Split large and uneven-dense clusters using k-means. 
-    * **Region/Connectivity Ranking:** considers the distance, time, RSSI, and cluster centrality parameters to weight and rank the cluster connectivity. The higher the number, the better the connectivity and generally picks out the best clusters. The optimal clusters will show high performance and connectivity throughout various timestamps.
+    * **Region/Connectivity Ranking:** considers the distance, time, RSSI, and cluster centrality parameters to weight and rank the cluster connectivity. The higher the number, the better the connectivity and generally picks the best clusters. The optimal clusters will show high performance and connectivity throughout various timestamps.
 
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
@@ -27,8 +27,10 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 * **Fog/Region Selection:** Clustering vehicles with K-Means and DB-Scan algorithms. This requires an estimated future position (linear regression), RSU time, Received Signal Strength Indication (RSSI), and average vertex degree.
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
-
-Pg 48/83
+Veins - DSRC Protocol, connections. connects SUMO, and Omnet
+Simu5G - 5G network BS and LTE
+SUMO & Omnet - mobility and network connectivity definitions. 
+Pg 52/83
 
 
 # Attributes 
