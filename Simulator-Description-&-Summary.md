@@ -29,7 +29,7 @@ This page will give descriptions of the Simulator Components and how each compon
     * **src/**           OMNeT++ sources
       * **sim/**         simulation kernel
         * **parsim/**    files for distributed execution
-        * **netbuilder/**files for dynamically reading NED files
+        * **netbuilder/** files for dynamically reading NED files
       * **envir/**       common code for user interfaces
       * **cmdenv/**      command-line user interface
       * **qtenv/**       Qt-based user interface
