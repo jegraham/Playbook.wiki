@@ -1,12 +1,14 @@
 This page will give descriptions of the Simulator Components and how each component works: 
 
 # SUMO - Simulation of Urban MObility
+It is a simulation tool for setting up maps, networks, and configurations. For our general research this will support Omnet++.
+
 [SUMO Tutorials](https://sumo.dlr.de/docs/Tutorials/index.html) 
 
  **NOTE:** Not necessary to understand how SUMO works in research as it is primarily set up and supports Omnet++ connectivity. This will be important if you would like to add/modify another map (rou.xml), network (net.xml), or configuration (sumo.cfg) into the environment.
 
 # The Objective Modular Network Testbed (Omnet++) 
-Is an object-oriented modular discrete event network simulation framework. It has a generic architecture used in various domains. This is a tool for writing simulations. Well-written modules are reusable and resemble LEGO blocks.
+It is an object-oriented modular discrete event network simulation framework. It has a generic architecture used in various domains. This is a tool for writing simulations. Well-written modules are reusable and resemble LEGO blocks.
 [Omnet++ Tutorials](https://docs.omnetpp.org/tutorials/tictoc/part1/)
 
 * **Network Description File (NED)** Describes the structure of the simulation model in the [NED language](https://doc.omnetpp.org/omnetpp/manual/index.html#cha:ned-lang), including simple modules, connections, and assembly. NED lets the user declare simple modules and connect and assemble them into compound modules. The user can label some compound modules as networks or self-contained simulation models. Channels are another component type whose instances can also be used in compound modules.
