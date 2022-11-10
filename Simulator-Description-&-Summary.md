@@ -20,8 +20,7 @@ It is an object-oriented modular discrete event network simulation framework. It
 
 * **Message Definitions (msg)** Define a message type and add data fields to translate message definitions into full-fledged C++ classes.
 
-
-
+* **Makefile** This takes the NED file and generates an h, cc, and msg file. 
 
 
 
