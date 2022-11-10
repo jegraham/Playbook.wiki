@@ -15,8 +15,8 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 * **MDP Modeling:** Clusters vehicles to estimate the likelihood of performance and uncertainty of cluster variation. Ultimately this determines which clusters are suitable for long-term stable and efficient service demands. Formulas used include Bellman and Bellman's optimal principle. 
 * **Rewards:** Directly indicate the best clustering reliability regarding vehicular connectivity.
 * **Transition Discounts:** Future iterations dealing with the expected total discount reward.
-* **Policies:** Implements Markov policy.The MDP model uses optimal actions based on conditional transition probabilities to obtain The optimal policy, which, optimistically estimates the connectivity transfer metric in the clustering algorithm
-* **Fog Estimation:** Inductive greedy search process based on Bellman's optimal principle to determine best strategy for subsequent decisions based on the initial state and decision.  
+* **Policies:** Implements Markov policy.The MDP model uses optimal actions based on conditional transition probabilities to obtain The optimal policy, which optimistically estimates the connectivity transfer metric in the clustering algorithm
+* **Fog Estimation:** Inductive greedy search process based on Bellman's optimal principle to determine the best strategy for subsequent decisions based on the initial state and decision. The algorithm searches the given reward matrix for the optimal convergence approach.
 
 * **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
 * **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
@@ -27,7 +27,7 @@ Dynamically cluster vehicles with the implementation of SDVN for dynamic regions
 * **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
 
-Pg 41/83
+Pg 48/83
 
 
 # Attributes 
