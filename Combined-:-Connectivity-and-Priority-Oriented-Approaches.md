@@ -1,10 +1,6 @@
 # Work Summary 
 Dynamically cluster vehicles with the implementation of SDVN for dynamic regions and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time.
 
-
-
-Low latency, fast connection, secure communication, and high coverage at the same time have become a challenge for V2X
-
 * **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and number of vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
     * **Merging Clusters:** Merge two adjacent small size (<5%) clusters to improve connectivity and stability. If the clusters are close enough, the original merged cluster is deleted, and a new one is added to the total cluster.
     * **Splitting Clusters:** Split large and uneven-dense clusters using k-means. 
@@ -16,7 +12,12 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **Central Fog Controller:** The node that vehicles communicate with and provides responses based on behaviour and historical data. This can connect directly to the cloud. 
 * **SDVN/Fog Supervision Model:** Is the layer between the network and software layer. It provides a connectivity assessment within the area, seeking vehicles/clusters of vehicles to compute service requests. This also implements MDP to verify and measure node connection status amongst each cluster to perform service matching. (Also summarized as SDVN + 5G + DSRC). 
 * **Region Connectivity Status:** Regular connectivity-based communication within a region and is definite, meaning mobility-based. 
-* **Region Partitioning:** 
+* **MDP Modeling:** Clusters vehicles to estimate the likelihood of performance and uncertainty of cluster variation. Ultimately this determines which clusters are suitable for long-term stable and efficient service demands. Formulas used include Bellman and Bellman's optimal principle. 
+* **Rewards:** Directly indicate the best clustering reliability regarding vehicular connectivity.
+* **Transition Discounts:** Future iterations dealing with the expected total discount reward.
+* **Policies:** Implements Markov policy.The MDP model uses optimal actions based on conditional transition probabilities to obtain The optimal policy, which, optimistically estimates the connectivity transfer metric in the clustering algorithm
+* **Fog Estimation:** Inductive greedy search process based on Bellman's optimal principle to determine best strategy for subsequent decisions based on the initial state and decision.  
+
 * **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
 * **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
 * **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signal propagation advantages for data transmission. 
