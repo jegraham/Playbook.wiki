@@ -7,7 +7,7 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
-* **Core/Center Node:**Defined to connect to either the header node and RSU simultaneously, this improves the reliability of nodes by redundancy. 
+* **Core/Center Node:** Defined to connect to either the header node and RSU simultaneously, this improves the reliability of nodes by redundancy. 
 * **Central Controller:** The node that vehicles communicate with and provides responses based on behaviour and historical data. 
 * **SDVN/Fog Supervision Model:** Is the layer between the network and software layer. It provides a connectivity assessment within the area, seeking vehicles/clusters of vehicles to compute service requests. This also implements MDP to verify and measure node connection status amongst each cluster to perform service matching. (Also summarized as SDVN + 5G + DSRC). 
 * **Region Connectivity Status:** Regular connectivity-based communication within a region and is definite, meaning mobility-based. 
@@ -15,8 +15,11 @@ Low latency, fast connection, secure communication, and high coverage at the sam
 * **Region Ranking:** 
 * **K-Means Clustering Algorithm:** Combines with vehicular connectivity and merges/splits over time.
 * **DSRC:** Is the primary network for vehicle networking and interconnection to collect and analyze interaction data. 
-* **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signals propagation advantages for data transmission. 
-
+* **5G:** Is more comprehensive than DSRC as it offers a range of connectivity and signal propagation advantages for data transmission. 
+* **MDP Short-term Communication Prediction:** Relies on the connectivity history of vehicles and infrastructure to determine connectivity. This is improved by adding a clustering classification and rating.
+* **Fog Management Policy:** Maps the MDP model to define regions to perform an evaluation of regional connectivity predictions
+* **Fog/Region Selection:** Clustering vehicles with K-Means and DB-Scan algorithms. This requires an estimated future position (linear regression), RSU time, Received Signal Strength Indication (RSSI), and average vertex degree.
+* **MDP Mapping:** Clusters individual vehicles with a related RSU. This mapping type requires the central vehicle to remain connected to the RSU for efficient service. The main idea is the cluster has to choose it's actions and maximize the total reward. 
 
 # Attributes 
 * **Distance:** Is the distance between a vehicle and infrastructure (e.g. cell tower).
