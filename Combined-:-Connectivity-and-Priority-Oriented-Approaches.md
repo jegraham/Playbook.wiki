@@ -1,10 +1,13 @@
 # Work Summary 
 Dynamically cluster vehicles with the implementation of SDVN for dynamic regions and time through a stochastic/MDP-based model. Allowing for improved connection, service delivery, and cloud systems. The network, composed of 5G and WAVE, dynamically implements the attributes to cluster and determine patterns over time. Results show that the more spares, the larger the clusters are to accommodate the lack in the network. The more dense the clusters, there will be as many resources are closer together.
 
+Conducted various phases of research ranging from K-means, DBScan, and dynamic clustering to MDP Fog Management Modeling
+
+
 * **Connectivity:** RSU and 5G BS record position, speed, direction, recording time, surrounding neighbour vehicles, and several vehicle information acquisitions. Indicator parameters include; next distance (predicts next position of vehicle), RSU stay time (time of vehicle will be in RSU range), RSSI indicator (signal strength), and connection degree (how densely connected the current vehicle is). When clustering, the node/vehicle with the best connectivity is assigned to the cluster.
     * **Merging Clusters:** Merge two adjacent small size (<5%) clusters to improve connectivity and stability. If the clusters are close enough, the original merged cluster is deleted, and a new one is added to the total cluster.
     * **Splitting Clusters:** Split large and uneven-dense clusters using k-means. 
-    * **Region/Connectivity Ranking:** considers the distance, time, RSSI, and cluster centrality parameters to weight and rank the cluster connectivity. The higher the number, the better the connectivity and generally picks the best clusters. The optimal clusters will show high performance and connectivity throughout various timestamps.
+    * **Region/Connectivity Ranking:** considers the distance, time, RSSI, and cluster centrality parameters to weigh and rank the cluster connectivity. The higher the number, the better the connectivity and generally picks the best clusters. The optimal clusters will show high performance and connectivity throughout various timestamps.
 
 
 * **Vehicles:** Defined as connecting directly to RSU/5G base stations. 
@@ -37,7 +40,7 @@ Pg 52/83
 * **Distance:** Is the distance between a vehicle and infrastructure (e.g. cell tower).
 * **Received signal strength:** Is determined based on the exchange of messages and time.
 * **Time:** Is the vehicle's length within range.
-* **Connection Degree:** Is a vehicle's connection with its neighbours.
+* **Connection Degree:** This is a vehicle's connection with its neighbours.
 
 
 # Calculations & Algorithms
@@ -46,12 +49,8 @@ Pg 52/83
 * **Estimated Time in Communication Range:** Calculates the dwell time within a signal coverage and includes location, velocity, and time. 
 * **Connection Degree:** Monitors the connectable devices within the communication range by counting the broadcasted messages to neighbouring devices at each time segment. 
 
-
-
 # Areas of Expansion
-
-
-
+- Resource Allocation assigned by the Fog Manager - Improve the Fog Manager's consciousness on resource allocation.
 
 # Overview
 * [Architecture Diagram and Overviews](https://app.terrastruct.com/diagrams/277976814) `--> Convert to Readme`
