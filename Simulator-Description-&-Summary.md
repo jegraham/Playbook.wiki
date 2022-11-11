@@ -77,9 +77,14 @@ It is an object-oriented modular discrete event network simulation framework. It
       * **topologyexport/**  Export the topology of a model in runtime
       ...
 
-# INET 
-- Component Library?
+# INET Framework
+Is an Open-Source Model library for Omnet++ simulations. It provides protocols(IEEE 802.11, MANET, MPLS, LTE, etc. ), agents, and other research models. 
+
+[INET Tutorials](https://inet.omnetpp.org/Tutorials.html)
+
 
 # Veins 
+
+[Veins Tutorials](https://veins.car2x.org/tutorial/)
 
 # Simu5G 
