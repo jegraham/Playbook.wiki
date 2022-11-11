@@ -1,6 +1,6 @@
 This page will give descriptions of the Simulator Components and how each component works: 
 
-# SUMO - Simulation of Urban MObility
+# Simulation of Urban MObility (SUMO)
 It is a simulation tool for setting up maps, networks, and configurations. For our general research this will support Omnet++.
 
 [SUMO Tutorials](https://sumo.dlr.de/docs/Tutorials/index.html) 
