@@ -62,6 +62,8 @@ directory and add a line something like this:
 * Import the veins project by selecting `file > Import > General: Existing Projects into Workspace`
 * Build project `Project > Build All`
 
+[Steps to run in Singularity](https://veins.car2x.org/tutorial/#batch)
+
 ## Additional Projects and Packages
 * Import the additional projects and packages by selecting `file > Import > General: Existing Projects into Workspace`
 * Build project `Project > Build All`
