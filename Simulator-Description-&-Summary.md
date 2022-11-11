@@ -87,7 +87,7 @@ It is an Open-Source Model library for Omnet++ simulations. It provides protocol
 It is an Open-Source Framework for Omnet++ network simulations. It is based on Omnet++ and SUMO for a road traffic simulator. It extends a comprehensive suite of Inter-Vehicle Communication(IVC) simulation models.
 
 [Veins Tutorials](https://veins.car2x.org/tutorial/)
-
+[Veins Tutorial Paper](https://www.cms-labs.org/bib/sommer2019veins/sommer2019veins.pdf)
 [Run in Singularity](https://veins.car2x.org/tutorial/#batch)
 
 
