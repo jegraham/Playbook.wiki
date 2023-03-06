@@ -1,6 +1,9 @@
 # Conda
 [Conda Install](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 
+May need to enable the .sh file with these steps - [chmod + x command](https://www.wikihow.com/Execute-INSTALL.sh-Files-in-Linux-Using-Terminal#:~:text=In%20Ubuntu%2C%20right%2Dclick%20the,%2C%22%20and%20then%20click%20Close.&text=Once%20you%20make%20install.sh,by%20double%2Dclicking%20the%20file.)
+
+
 # PyTorch 
 
 
