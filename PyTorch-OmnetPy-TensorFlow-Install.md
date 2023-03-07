@@ -11,6 +11,8 @@ May need to enable the .sh file with these steps - [chmod + x command](https://w
 
 [Cuda Examples](https://github.com/nvidia/cuda-samples)
 
+[MLNX_OFED Install](https://docs.nvidia.com/networking/display/MLNXOFEDv531050/Installing+Mellanox+OFED#InstallingMellanoxOFED-ofedinstallationusingapt-getInstallingMLNX_OFEDUsingapt-get)
+
 [PyTorch Prerequisites](https://github.com/pytorch/pytorch#from-source)
 
 [PyTorch Basics](https://varhowto.com/install-pytorch-ubuntu-20-04/#PyTorch_Ubuntu_20_04)
