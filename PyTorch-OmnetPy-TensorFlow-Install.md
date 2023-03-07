@@ -9,6 +9,8 @@ May need to enable the .sh file with these steps - [chmod + x command](https://w
 # PyTorch 
 [Cuda Install](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
 
+[Cuda Examples](https://github.com/nvidia/cuda-samples)
+
 [PyTorch Prerequisites](https://github.com/pytorch/pytorch#from-source)
 
 [PyTorch Basics](https://varhowto.com/install-pytorch-ubuntu-20-04/#PyTorch_Ubuntu_20_04)
