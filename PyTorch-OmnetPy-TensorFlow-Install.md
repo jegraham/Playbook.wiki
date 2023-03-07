@@ -13,6 +13,7 @@ May need to enable the .sh file with these steps - [chmod + x command](https://w
 
 To test the PyTorch install call `python` or `python3` in the command line and enter the sample commands of `import torch` `torch.cuda.is_available()`
 
+[PyTorch Tutorial](https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html)
 
 
 
