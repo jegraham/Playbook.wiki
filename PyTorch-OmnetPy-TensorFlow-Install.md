@@ -1,5 +1,5 @@
 # Conda
-[Conda Install - Desktop ](https://docs.anaconda.com/anaconda/install/linux/)
+[Conda Install - Successful on Desktop ](https://docs.anaconda.com/anaconda/install/linux/)
 
 [Conda Install](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 
@@ -7,6 +7,8 @@ May need to enable the .sh file with these steps - [chmod + x command](https://w
 
 
 # PyTorch 
+[PyTorch Prerequisites](https://github.com/pytorch/pytorch#from-source)
+[PyTorch Basics](https://varhowto.com/install-pytorch-ubuntu-20-04/#PyTorch_Ubuntu_20_04)
 
 
 
