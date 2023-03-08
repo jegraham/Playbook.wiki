@@ -39,6 +39,8 @@ May need to enable the .sh file with these steps - [chmod + x command](https://w
 
 
 # PyTorch 
+[Follow above steps for Cuda/Nvidia and then add this if driver mismatch](https://linuxconfig.org/how-to-install-cuda-on-ubuntu-20-04-focal-fossa-linux)
+
 [Cuda Install](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_local)
 
 [Cuda Examples](https://github.com/nvidia/cuda-samples)
