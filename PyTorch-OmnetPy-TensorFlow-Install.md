@@ -1,3 +1,35 @@
+# Sager Kudrick steps -
+
+Install Cuda 11.7 Toolkit: https://developer.nvidia.com/cuda-11-7-0-download-archive
+(I originally downloaded the latest version, however pytorch only seems to be compatible with 11.6 and 11.7)- if you installed the .exe that has 120 in the name you'll need to uninstall this and ensure you install the 117 .exe version, that should have 117 in the .exe name
+
+Install pytorch- if you go to https://pytorch.org/ and scroll down, you can select your OS, package, language, and compute platform and it'll generate the install commands for you
+
+I chose stable->Windows->Pip->Python->CUDA 11.7 and it generated this command to paste into my terminal: "pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117"
+
+In order to get mine to work after initially installing it wrong, I also had to pip uninstall torch, torchvision, and torchaudio before pasting the pytorch install into my terminal to finally get it working
+
+I've also read that you can still encounter the error if you don't have an appropriate GPU...in which case, prior to having CUDA installed I was able to run https://github.com/pytorch/opacus/blob/main/examples/imdb.py
+
+with python imdb.py --device=cpu
+rather than python imdb.py --device cuda:0
+
+Hope this helps, let me know if you still have any problems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Conda
 [Conda Install - Successful on Desktop ](https://docs.anaconda.com/anaconda/install/linux/)
 
