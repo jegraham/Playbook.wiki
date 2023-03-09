@@ -60,8 +60,8 @@ To test the PyTorch install call `python` or `python3` in the command line and e
 
 # TensorFlow
 [TensorFlow Install Steps](https://www.tensorflow.org/install)
-
-
+[TensorFlow Extra (make sure CUDNN is installed](https://www.tensorflow.org/install/pip)
+[TensorFlow Build](https://www.tensorflow.org/install/source#install_python_and_the_tensorflow_package_dependencies)
 
 # OmnetPy 
 
