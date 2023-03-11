@@ -1,6 +1,6 @@
 # Latest Steps 
 [Follow these steps](https://gist.github.com/primus852/b6bac167509e6f352efb8a462dcf1854)
-
+[Cudnn not installing with above steps ] (https://askubuntu.com/questions/1429895/cannot-install-cudnn-8-5-0-96-on-ubuntu-22-04-shows-the-public-cuda-gpg-key-do)
 
 # Sager Kudrick steps -
 
