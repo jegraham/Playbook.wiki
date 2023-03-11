@@ -1,3 +1,7 @@
+# Latest Steps 
+[Follow these steps](https://gist.github.com/primus852/b6bac167509e6f352efb8a462dcf1854)
+
+
 # Sager Kudrick steps -
 
 Install Cuda 11.7 Toolkit: https://developer.nvidia.com/cuda-11-7-0-download-archive
