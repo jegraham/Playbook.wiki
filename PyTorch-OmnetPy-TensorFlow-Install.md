@@ -2,6 +2,8 @@
 [Follow these steps](https://gist.github.com/primus852/b6bac167509e6f352efb8a462dcf1854)
 [Cudnn not installing with above steps ] (https://askubuntu.com/questions/1429895/cannot-install-cudnn-8-5-0-96-on-ubuntu-22-04-shows-the-public-cuda-gpg-key-do)
 
+[CUdnn Steps](https://medium.com/geekculture/install-cuda-and-cudnn-on-windows-linux-52d1501a8805#68ce)
+
 # Sager Kudrick steps -
 
 Install Cuda 11.7 Toolkit: https://developer.nvidia.com/cuda-11-7-0-download-archive
