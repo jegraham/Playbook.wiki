@@ -1,76 +1,83 @@
 #PyTorch Install (Ubuntu 22.04) 
-* Install CUDA - 
-* Install CudNN - 
-* 
 
-`#!/bin/bash`
-
-`### steps ####`
-`# verify the system has a cuda-capable gpu`
-`# download and install the nvidia cuda toolkit and cudnn`
-`# setup environmental variables`
-`# verify the installation`
-`###`
-
-`### to verify your gpu is cuda enable check`
+## Prerequisites 
+Verify your gpu is cuda enable check
 `lspci | grep -i nvidia`
 
-`### If you have previous installation remove it first. `
+Remove preview installation before proceeding 
 `sudo apt-get purge nvidia*`
 `sudo apt remove nvidia-*`
 `sudo rm /etc/apt/sources.list.d/cuda*`
 `sudo apt-get autoremove && sudo apt-get autoclean`
 `sudo rm -rf /usr/local/cuda*`
 
-`# system update`
 `sudo apt-get update`
 `sudo apt-get upgrade`
 
-`# install other import packages`
+Import packages 
 `sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev`
-
-`# first get the PPA repository driver`
 `sudo add-apt-repository ppa:graphics-drivers/ppa`
 `sudo apt update`
 
-`# install nvidia driver with dependencies`
-`sudo apt install libnvidia-common-515`
-`sudo apt install libnvidia-gl-515`
-`sudo apt install nvidia-driver-515`
 
+## CUDA V11.7 Install 
+Additional documentation [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
+Install Nvidia Driver with dependencies
+`sudo apt install libnvidia-common-515
+sudo apt install libnvidia-gl-515
+sudo apt install nvidia-driver-515
+`
+
+CUDA Install [Steps link](https://developer.nvidia.com/cuda-11-7-0-download-archive)
 `wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin`
 `sudo mv cuda-ubuntu2204.pin /etc/apt/preferences.d/cuda-repository-pin-600`
-`sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/3bf863cc.pub`
-`sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/ /"`
+`wget https://developer.download.nvidia.com/compute/cuda/11.7.0/local_installers/cuda-repo-ubuntu2204-11-7-local_11.7.0-515.43.04-1_amd64.deb`
+`sudo dpkg -i cuda-repo-ubuntu2204-11-7-local_11.7.0-515.43.04-1_amd64.deb`
+`sudo cp /var/cuda-repo-ubuntu2204-11-7-local/cuda-*-keyring.gpg /usr/share/keyrings/`
 `sudo apt-get update`
 
- `# installing CUDA-11.7`
-`sudo apt install cuda-11-7 `
 
-`# setup your paths`
+Alternatively these steps
+`wget https://developer.download.nvidia.com/compute/cuda/11.7.0/local_installers/cuda_11.7.0_515.43.04_linux.run`
+`sudo sh cuda_11.7.0_515.43.04_linux.run`
+
+Install CUDA
+`sudo apt-get install linux-headers-$(uname -r)`
+`sudo apt-get -y install cuda-11-7`
 `echo 'export PATH=/usr/local/cuda-11.7/bin:$PATH' >> ~/.bashrc`
 `echo 'export LD_LIBRARY_PATH=/usr/local/cuda-11.7/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc`
 `source ~/.bashrc`
 `sudo ldconfig`
 
-`# install cuDNN v11.7`
-`# First register here: https://developer.nvidia.com/developer-program/signup`
 
-`CUDNN_TAR_FILE="cudnn-linux-x86_64-8.5.0.96_cuda11-archive.tar.xz"`
-`wget https://developer.nvidia.com/compute/cudnn/secure/8.5.0/local_installers/11.7/cudnn-linux-x86_64-8.5.0.96_cuda11-archive.tar.xz`
-`tar -xzvf ${CUDNN_TAR_FILE}`
+## cuDNN 8.5 Install 
+Ensure you are registered [here](https://developer.nvidia.com/developer-program/signup)
 
-`# copy the following files into the cuda toolkit directory.`
+
+
+
+copy the following files into the cuda toolkit directory.
 `sudo cp -P cuda/include/cudnn.h /usr/local/cuda-11.7/include`
 `sudo cp -P cuda/lib/libcudnn* /usr/local/cuda-11.7/lib64/`
 `sudo chmod a+r /usr/local/cuda-11.7/lib64/libcudnn*`
 
-`# Finally, to verify the installation, check`
+
+
+## PyTorch 1.12.1 
+Verify CUDA an cuDNN Install 
 `nvidia-smi`
 `nvcc -V`
 
-`# install Pytorch (an open source machine learning framework)`
+Install PyTorch 
 `pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117`
+
+
+
+
+
+
+
+
 
 
 
