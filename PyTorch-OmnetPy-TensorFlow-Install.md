@@ -24,10 +24,7 @@ Import packages
 ## CUDA V11.7 Install 
 Additional documentation [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)  
 Install Nvidia Driver with dependencies  
-`sudo apt install libnvidia-common-515  
-sudo apt install libnvidia-gl-515  
-sudo apt install nvidia-driver-515  
-`
+`sudo apt install libnvidia-common-515 libnvidia-gl-515 nvidia-driver-515`  
 
 CUDA Install [Steps link](https://developer.nvidia.com/cuda-11-7-0-download-archive)  
 `wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin`  
