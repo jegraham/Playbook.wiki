@@ -16,7 +16,7 @@ Remove preview installation before proceeding
 `sudo apt-get upgrade`
 
 Import packages 
-`sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev`
+`sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev python3-pip`
 `sudo add-apt-repository ppa:graphics-drivers/ppa`
 `sudo apt update`
 
@@ -97,9 +97,11 @@ Verify CUDA an cuDNN Install
 `nvidia-smi`
 `nvcc -V`
 
-Install PyTorch 
+[Install PyTorch](https://pytorch.org/get-started/locally/) 
 `pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117`
 
+Conda Install option 
+`conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia`
 
 
 ## Verify Install 
@@ -108,10 +110,15 @@ CUDA install verification
 `nvcc -V`
 
 PyTorch and GPU setup verification
+`python`
+
 `import torch`
 `print(torch.cuda.is_available())`
 
 
+`import torch`
+`x = torch.rand(5, 3)`
+`print(x)`
 
 
 
