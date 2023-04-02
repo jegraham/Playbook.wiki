@@ -3,10 +3,10 @@
 ## Prerequisites 
 
 Verify your gpu is cuda enable check
-`lspci | grep -i nvidia`
+`lspci | grep -i nvidia` \\
 
 Remove preview installation before proceeding 
-`sudo apt-get purge nvidia*`
+`sudo apt-get purge nvidia*` \\
 `sudo apt remove nvidia-*`
 `sudo rm /etc/apt/sources.list.d/cuda*`
 `sudo apt-get autoremove && sudo apt-get autoclean`
