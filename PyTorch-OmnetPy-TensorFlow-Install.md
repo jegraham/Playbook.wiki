@@ -1,6 +1,7 @@
-#PyTorch Install (Ubuntu 22.04) 
+# PyTorch Install (Ubuntu 22.04) 
 
 ## Prerequisites 
+
 Verify your gpu is cuda enable check
 `lspci | grep -i nvidia`
 
@@ -44,22 +45,50 @@ Alternatively these steps
 Install CUDA
 `sudo apt-get install linux-headers-$(uname -r)`
 `sudo apt-get -y install cuda-11-7`
+
+Ensure the system is using the correct nvidia driver path
 `echo 'export PATH=/usr/local/cuda-11.7/bin:$PATH' >> ~/.bashrc`
 `echo 'export LD_LIBRARY_PATH=/usr/local/cuda-11.7/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc`
 `source ~/.bashrc`
 `sudo ldconfig`
+`reboot`
 
 
 ## cuDNN 8.5 Install 
 Ensure you are registered [here](https://developer.nvidia.com/developer-program/signup)
-
-
-
+[Download Here](https://developer.nvidia.com/cudnn)
+Extract and run the download 
+`tar -xzvf cudnn-11.5-linux-x64-v8.5.0.56.tgz`
 
 copy the following files into the cuda toolkit directory.
 `sudo cp -P cuda/include/cudnn.h /usr/local/cuda-11.7/include`
 `sudo cp -P cuda/lib/libcudnn* /usr/local/cuda-11.7/lib64/`
-`sudo chmod a+r /usr/local/cuda-11.7/lib64/libcudnn*`
+`sudo chmod a+r /usr/local/cuda/include/cudnn*.h /usr/local/cuda/lib64/libcudnn*`
+`export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH`
+`export CPATH=/usr/local/cuda/include:$CPATH`
+`source ~/.bashrc`
+
+Verify the install 
+`cat /usr/local/cuda/include/cudnn_version.h | grep CUDNN_MAJOR -A 2`
+
+### Anaconda Install 
+[Download Here](https://www.anaconda.com/products/distribution#linux)
+
+`sha256sum Anaconda<version>-Linux-x86_64.sh`
+`bash Anaconda<version>-Linux-x86_64.sh`
+Select 'accept'
+Once install is complete reopen the terminal window. Test the installation 
+`conda --version`
+
+
+
+Set up Anaconda/conda environment
+`conda create --name pytorch`
+`conda activate pytorch`
+
+
+Install PyTorch with GPU CUDA 11.7 support 
+`conda install pytorch torchvision torchaudio cudatoolkit=11.1 -c pytorch -c conda-forge`
 
 
 
@@ -73,7 +102,14 @@ Install PyTorch
 
 
 
+## Verify Install 
+CUDA install verification
+`nvidia-smi`
+`nvcc -V`
 
+PyTorch and GPU setup verification
+`import torch`
+`print(torch.cuda.is_available())`
 
 
 
