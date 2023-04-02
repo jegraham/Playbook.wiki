@@ -15,9 +15,9 @@ Remove preview installation before proceeding
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 
-Import packages 
-`sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev python3-pip`  
-`sudo add-apt-repository ppa:graphics-drivers/ppa`  
+Import packages   
+`sudo apt-get install g++ freeglut3-dev build-essential libx11-dev libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev python3-pip`    
+`sudo add-apt-repository ppa:graphics-drivers/ppa`    
 `sudo apt update`  
 
 
