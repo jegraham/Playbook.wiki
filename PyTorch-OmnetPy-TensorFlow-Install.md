@@ -131,7 +131,14 @@ Install the Dependencies for the TensorRT packages
 `sudo apt-get install -y --no-install-recommends build-essential cmake git libatlas-base-dev libboost-all-dev libopencv-dev python3-dev python3-numpy python3-pil python3-wheel python3-pip`
 
 
-[TensorRT Documentation](https://docs.nvidia.com/tao/tao-toolkit-archive/tlt-30/text/tensorrt.html)
+[TensorRT Documentation](https://docs.nvidia.com/tao/tao-toolkit-archive/tlt-30/text/tensorrt.html)  
+Download TensorRT [here](https://developer.nvidia.com/nvidia-tensorrt-8x-download)  
+
+Extract the file   
+`sudo dpkg -i <package-name>.deb`
+
+Confirm the package is installed 
+`dpkg -l | grep TensorRT`
 
 
 # OmnetPy 
