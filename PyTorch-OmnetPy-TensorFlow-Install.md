@@ -135,10 +135,15 @@ Install the Dependencies for the TensorRT packages
 Download TensorRT [here](https://developer.nvidia.com/nvidia-tensorrt-8x-download)  
 
 Extract the file   
-`sudo dpkg -i <package-name>.deb`
+`sudo dpkg -i <package-name>.deb`  
 
-Confirm the package is installed 
-`dpkg -l | grep TensorRT`
+Confirm the package is installed   
+`dpkg -l | grep TensorRT`  
+
+Install TensorRT  
+`sudo apt-get install tensorrt`  
+`sudo apt-get install python3-libnvinfer-dev python3-libnvinfer-plugin-dev python3-libnvinfer-samples uff-converter-tf`  
+
 
 
 # OmnetPy 
