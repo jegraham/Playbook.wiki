@@ -127,6 +127,13 @@ PyTorch and GPU setup verification
 [TensorFlow Extra (make sure CUDNN is installed](https://www.tensorflow.org/install/pip)
 [TensorFlow Build](https://www.tensorflow.org/install/source#install_python_and_the_tensorflow_package_dependencies)
 
+Install the Dependencies for the TensorRT packages 
+`sudo apt-get install -y --no-install-recommends build-essential cmake git libatlas-base-dev libboost-all-dev libopencv-dev python3-dev python3-numpy python3-pil python3-wheel python3-pip`
+
+
+[TensorRT Documentation](https://docs.nvidia.com/tao/tao-toolkit-archive/tlt-30/text/tensorrt.html)
+
+
 # OmnetPy 
 
 # Veins-Gym
