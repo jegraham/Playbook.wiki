@@ -20,3 +20,25 @@
 |  - INET 4.3.2     |                     |                     |                    | :heavy_check_mark: |
 |  - Connectivity   |                     |                     |                    | :heavy_check_mark: |
 
+
+# Feature Vector Parameters 
+
+| Parameter         |    Priority         |    Connectivity     |   Final Output     | 
+| ----------------- | ------------------- | ------------------- |------------------- |
+| Vehicle ID        |                     | :heavy_check_mark:  |                    |
+| Position X        |                     |                     |                    |
+| Position Y        |                     |                     |                    |
+| Direction         |                     |                     |                    |
+| Acceleration      |                     |                     |                    |
+| Speed Average     |                     |                     |                    |
+| Vehicle Width     |                     |                     |                    |
+| Vehicle Length    |                     |                     |                    |
+| Broadcast Radius  |                     |                     |                    |
+| Closest RSU       |                     |                     |                    |
+| # Hops to RSU     |                     |                     |                    |
+| RSSI              |                     |                     |                    |
+| Density(#vehicles)|                     |                     |                    |
+|                   |                     |                     |                    |
+|                   |                     |                     |                    |
+|                   |                     |                     |                    |
+|                   |                     |                     |                    |
