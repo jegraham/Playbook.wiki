@@ -3,7 +3,7 @@
 | **Omnet++ 5.7**   | ------------------- | ------------------- |------------------- |------------------- |
 |  - Samples        | :heavy_check_mark:  |                     |                    | :heavy_check_mark: |
 |  - SUMO V1.16     | :heavy_check_mark:  |                     |                    | :heavy_check_mark: |
-|  - Veins V5.2     | :heavy_check_mark:  |                     |                    |                    |
+|  - Veins V5.2     | :heavy_check_mark:  |                     |                    | :heavy_check_mark: |
 |  -  Priority      |                     |                     |                    | :heavy_check_mark: |
 | **Omnet++ 6.0**   | ------------------- |-------------------- |------------------- |------------------- |
 |  - Samples        |                     |                     |                    |                    |
