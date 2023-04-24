@@ -1,22 +1,21 @@
-| Environment   |    Laptop     |    Laptop VM  |   Desktop     |   Desktop  VM |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Omnet++ 5.7**   | ------------- | ------------- | ------------- | ------------- |
-|  - Samples    | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - SUMO V1.2  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - Veins V5.0 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| **Omnet++ 6.0 **  |  ------------- | ------------- | ------------- | ------------- |
-|  - Samples    | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - SUMO V1.2  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - Veins V5.2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - Simu5G V1.2| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - INET 4.3.2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| **Omnet 6 pre11** |  ------------- | ------------- | ------------- | ------------- |
-|  - Samples    | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - SUMO V1.2  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - Veins V5.2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - Simu5G V1.2| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-|  - INET 4.3.2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
+| Environment       |    Laptop           |    Laptop VM        |   Desktop          |   Desktop  VM      |
+| -------------     | ------------------- | ------------------- |------------------- |------------------- |
+| **Omnet++ 5.7**   | ------------------- | ------------------- |------------------- |------------------- |
+|  - Samples        | :heavy_check_mark:  |                     |                    |                    |
+|  - SUMO V1.2      |                     |                     |                    |                    |
+|  - Veins V5.0     |                     |                     |                    |                    |
+| **Omnet++ 6.0 **  | ------------------- |-------------------- |------------------- |------------------- |
+|  - Samples        |                     |                     |                    |                    |
+|  - SUMO V1.2      |                     |                     |                    |                    |
+|  - Veins V5.2     |                     |                     |                    |                    |
+|  - Simu5G V1.2    |                     |                     |                    |                    |
+|  - INET 4.3.2     |                     |                     |                    |                    |
+| **Omnet 6 pre11** | ------------------- |-------------------- |------------------- |------------------- |
+|  - Samples        |                     |                     |                    |                    |
+|  - SUMO V1.2      |                     |                     |                    |                    |
+|  - Veins V5.2     |                     |                     |                    |                    |
+|  - Simu5G V1.2    |                     |                     |                    |                    |
+|  - INET 4.3.2     |                     |                     |                    |                    |
 
 
 &#x2611; or &#9745;
