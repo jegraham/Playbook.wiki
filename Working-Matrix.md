@@ -25,20 +25,23 @@
 
 | Parameter         |    Priority         |    Connectivity     |   Final Output     | 
 | ----------------- | ------------------- | ------------------- |------------------- |
-| Time              | :heavy_check_mark:  |                     |                    
+| Time              | :heavy_check_mark:  | :heavy_check_mark:  |                    |
 | Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  |                    |
+| RSU ID            |                     | :heavy_check_mark:  |                    |
+| Distance          |                     | :heavy_check_mark:  |                    |
 | Position X        |                     |                     |                    |
 | Position Y        |                     |                     |                    |
 | Direction         |                     |                     |                    |
 | Acceleration      |                     |                     |                    |
-| Speed Average     |                     |                     |                    |
+| Velocity          |                     | :heavy_check_mark:  |                    |
 | Vehicle Width     |                     |                     |                    |
 | Vehicle Length    |                     |                     |                    |
 | Broadcast Radius  |                     |                     |                    |
 | Closest RSU       |                     |                     |                    |
 | # Hops to RSU     | :heavy_check_mark:  |                     |                    |
-| RSSI              |                     |                     |                    |
-| Density(#vehicles)|                     |                     |                    |
+| RSU Stay Time     |                     | :heavy_check_mark:  |                    |
+| RSSI              |                     | :heavy_check_mark:  |                    |
+| Density(#vehicles)|                     | :heavy_check_mark:  |                    |                 
 |                   |                     |                     |                    |
 |                   |                     |                     |                    |
 |                   |                     |                     |                    |
