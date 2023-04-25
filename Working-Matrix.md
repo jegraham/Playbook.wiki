@@ -26,7 +26,7 @@
 | Parameter         |    Priority         |    Connectivity     |   Final Output     | 
 | ----------------- | ------------------- | ------------------- |------------------- |
 | Time              | :heavy_check_mark:  |                     |                    
-| Vehicle ID        |                     | :heavy_check_mark:  |                    |
+| Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  |                    |
 | Position X        |                     |                     |                    |
 | Position Y        |                     |                     |                    |
 | Direction         |                     |                     |                    |
@@ -36,7 +36,7 @@
 | Vehicle Length    |                     |                     |                    |
 | Broadcast Radius  |                     |                     |                    |
 | Closest RSU       |                     |                     |                    |
-| # Hops to RSU     |                     |                     |                    |
+| # Hops to RSU     | :heavy_check_mark:  |                     |                    |
 | RSSI              |                     |                     |                    |
 | Density(#vehicles)|                     |                     |                    |
 |                   |                     |                     |                    |
