@@ -25,6 +25,7 @@
 
 | Parameter         |    Priority         |    Connectivity     |   Final Output     | 
 | ----------------- | ------------------- | ------------------- |------------------- |
+| Time              | :heavy_check_mark:  |                     |                    
 | Vehicle ID        |                     | :heavy_check_mark:  |                    |
 | Position X        |                     |                     |                    |
 | Position Y        |                     |                     |                    |
