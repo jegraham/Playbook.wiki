@@ -37,7 +37,7 @@
 | Vehicle Width     |                     |                     |                    |
 | Vehicle Length    |                     |                     |                    |
 | Broadcast Radius  |                     |                     |                    |
-| Closest RSU       |                     |                     |                    |
+| Closest RSU       |                     | :heavy_check_mark:  |                     |
 | # Hops to RSU     | :heavy_check_mark:  |                     |                    |
 | RSU Stay Time     |                     | :heavy_check_mark:  |                    |
 | RSSI              |                     | :heavy_check_mark:  |                    |
