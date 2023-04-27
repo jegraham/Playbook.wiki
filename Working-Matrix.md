@@ -27,8 +27,7 @@
     count = 0;
 
 
-| Parameter         |    Priority         |    Connectivity     |   Final Output     |   Vector                 
-  | 
+| Parameter         |    Priority         |    Connectivity     |   Final Output     |   Vector           | 
 | ----------------- | ------------------- | ------------------- |------------------- |------------------- |
 | Time              | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
