@@ -35,9 +35,9 @@
 | Distance          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Next Distance     |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Position General  |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Position X        |                     |                     | :heavy_check_mark: |                    |
-| Position Y        |                     |                     | :heavy_check_mark: |                    |
-| Direction         |                     |                     | :heavy_check_mark: |                    |
+| Position X        |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Position Y        |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Direction         |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Acceleration      |                     |                     |                    |                    |
 | Velocity          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Vehicle Width     |                     |                     |                    |                    |
