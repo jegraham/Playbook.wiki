@@ -22,27 +22,36 @@
 
 
 # Feature Vector Parameters 
+ cOutVector hopCountVector;
+    hopCountVector.setName("counter");
+    count = 0;
 
-| Parameter         |    Priority         |    Connectivity     |   Final Output     | 
-| ----------------- | ------------------- | ------------------- |------------------- |
-| Time              | :heavy_check_mark:  | :heavy_check_mark:  |                    |
-| Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  |                    |
-| RSU ID            |                     | :heavy_check_mark:  |                    |
-| Distance          |                     | :heavy_check_mark:  |                    |
-| Position X        |                     |                     |                    |
-| Position Y        |                     |                     |                    |
-| Direction         |                     |                     |                    |
-| Acceleration      |                     |                     |                    |
-| Velocity          |                     | :heavy_check_mark:  |                    |
-| Vehicle Width     |                     |                     |                    |
-| Vehicle Length    |                     |                     |                    |
-| Broadcast Radius  |                     |                     |                    |
-| Closest RSU       |                     | :heavy_check_mark:  |                     |
-| # Hops to RSU     | :heavy_check_mark:  |                     |                    |
-| RSU Stay Time     |                     | :heavy_check_mark:  |                    |
-| RSSI              |                     | :heavy_check_mark:  |                    |
-| Density(#vehicles)|                     | :heavy_check_mark:  |                    |                 
-|                   |                     |                     |                    |
-|                   |                     |                     |                    |
-|                   |                     |                     |                    |
-|                   |                     |                     |                    |
+
+| Parameter         |    Priority         |    Connectivity     |   Final Output     |   Vector                 
+  | 
+| ----------------- | ------------------- | ------------------- |------------------- |------------------- |
+| Time              | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| RSU ID            |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Distance          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Next Distance     |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Position General  |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Position X        |                     |                     |                    |                    |
+| Position Y        |                     |                     |                    |                    |
+| Direction         |                     |                     |                    |                    |
+| Acceleration      |                     |                     |                    |                    |
+| Velocity          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Vehicle Width     |                     |                     |                    |                    |
+| Vehicle Length    |                     |                     |                    |                    |
+| Broadcast Radius  |                     |                     |                    |                    |
+| Closest RSU       |                     | :heavy_check_mark:  |                    |                    |
+| # Hops to RSU     | :heavy_check_mark:  |                     |                    |                    |
+| RSU Stay Time     |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| RSSI              |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Car Table         |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Density(#vehicles)|                     | :heavy_check_mark:  |                    |                    |                 
+|                   |                     |                     |                    |                    |
+|                   |                     |                     |                    |                    |
+|                   |                     |                     |                    |                    |
+|                   |                     |                     |                    |                    |
+ 
