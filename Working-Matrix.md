@@ -81,9 +81,10 @@ throughput
 packetsent 
 rcvdpklifetime
 
-##inet>sctapp>sctpclient.ned
+## veins>src>veins>modules>mobility>traci>traCImobility.cc & .h
+posx 
+posy 
 
-##inet>sctapp>sctppeer.ned
 
 ##inet>queueing>queue>packetqueue.ned
 queueing time
