@@ -29,17 +29,17 @@
 
 | Parameter         |    Priority         |    Connectivity     |   Final Output     |   Vector           | 
 | ----------------- | ------------------- | ------------------- |------------------- |------------------- |
-| Time              | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Time              | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Vehicle ID        | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | RSU ID            |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Distance          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Distance          |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Next Distance     |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Position General  |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Position X        |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Position Y        |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Position X        |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
+| Position Y        |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Direction         |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Acceleration      |                     |                     |                    |                    |
-| Velocity          |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
+| Acceleration      |                     |                     |                    | :heavy_check_mark: |
+| Velocity          |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Vehicle Width     |                     |                     |                    |                    |
 | Vehicle Length    |                     |                     |                    |                    |
 | Broadcast Radius  |                     |                     |                    |                    |
@@ -81,9 +81,7 @@ throughput
 packetsent 
 rcvdpklifetime
 
-## veins>src>veins>modules>mobility>traci>traCImobility.cc & .h
-posx 
-posy 
+ 
 
 
 ##inet>queueing>queue>packetqueue.ned
