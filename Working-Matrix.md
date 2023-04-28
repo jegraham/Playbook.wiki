@@ -55,63 +55,39 @@
 |                   |                     |                     |                    |                    |
 
 # Adjust Neds 
-Inet>linklayer>ppp.ned
+##Inet>linklayer>ppp.ned
+
+//        @statistic[transmissionState](title="tx state"; source=transmissionStateChanged; record=timeavg,vector; interpolationmode=sample-hold);
+//        @statistic[txPk](title="packets transmitted"; source=packetSentToLower; record=count,"sum(packetBytes)","vector(packetBytes)"; interpolationmode=none);
+//        @statistic[rxPkOk](title="packets received OK"; source=rxPkOk; record=count,"sum(packetBytes)","vector(packetBytes)"; interpolationmode=none);
+//        @statistic[packetDropIncorrectlyReceived](title="packet drop: incorrectly received"; source=packetDropReasonIsIncorrectlyReceived(packetDropped); record=count,sum(packetBytes),vector(packetBytes); interpolationmode=none);
+//        @statistic[packetDropInterfaceDown](title="packet drop: interface down"; source=packetDropReasonIsInterfaceDown(packetDropped); record=count,sum(packetBytes),vector(packetBytes); interpolationmode=none);
+//        @statistic[rcvdPkFromHl](title="packets received from higher layer"; source=packetReceivedFromUpper; record=count,"sum(packetBytes)","vector(packetBytes)"; interpolationmode=none);
+//        @statistic[passedUpPk](title="packets passed to higher layer"; source=packetSentToUpper; record=count,"sum(packetBytes)","vector(packetBytes)"; interpolationmode=none);
 
 
 
-# NED IMPORTS 
+##simu>stack>phy>ltephy.ned
+servingcell
 
-----Omnetpp (NR>Cars)
-simu5g.simulations.cars.Highway
+##simu>stack>mac>ltemac.ned
+avgservedblockdl
+avgservedblockul
 
+##simu5g>src>veins_inet>veinsinetapplicationbase.ned
+packet sent 
+packet received 
+throughput
+packetsent 
+rcvdpklifetime
 
----- NR>Cars>Highway 
-   import inet.networklayer.configurator.ipv4.Ipv4NetworkConfigurator;  
-** import inet.networklayer.ipv4.RoutingTableRecorder;  
-   import inet.node.inet.AdhocHost;  
-   import inet.node.inet.Router;  
-   import inet.node.inet.StandardHost;  
-   import inet.node.ethernet.Eth10G;  
+##inet>sctapp>sctpclient.ned
 
-   import simu5g.world.radio.LteChannelControl;  
-   import simu5g.common.carrierAggregation.CarrierAggregation;  
-   import simu5g.nodes.Upf;  
-   import simu5g.common.binder.Binder;  
-   import simu5g.nodes.NR.gNodeB;  
-   import simu5g.nodes.cars.Car;  
+##inet>sctapp>sctppeer.ned
 
-
-   import org.car2x.veins.nodes.Scenario;  
-   import org.car2x.veins.nodes.RSU;  
-   //import org.car2x.veins.nodes.Car;  
-   //import org.car2x.veins.nodes.CellularTower;  
-  import org.car2x.veins.base.connectionManager.ConnectionManager;  
-  import org.car2x.veins.base.modules.BaseWorldUtility;  
-  import org.car2x.veins.visualizer.roads.RoadsCanvasVisualizer;  
-  import org.car2x.veins.modules.world.annotations.AnnotationManager;  
-
-
-   import simu5g.veins_inet.src.veins_inet.VeinsInetManager;  
-
-----gNodeb or eNodeB
-   import inet.linklayer.ppp.PppInterface;
-   import inet.mobility.static.StationaryMobility;
-   import inet.networklayer.common.InterfaceTable;
-** import inet.networklayer.ipv4.Ipv4RoutingTable;
-   import inet.networklayer.contract.IRoutingTable;
-   import inet.networklayer.contract.INetworkLayer;
-   import inet.applications.contract.IApp;
-   import inet.transportlayer.udp.Udp;
-   import inet.transportlayer.tcp.Tcp;
-   import inet.transportlayer.sctp.Sctp;
-   import inet.common.MessageDispatcher;
-
-   import simu5g.x2.LteX2App;
-   import simu5g.stack.ICellularNic;
-   import simu5g.common.cellInfo.CellInfo;
-   import simu5g.corenetwork.gtp.GtpUser;
-   import simu5g.corenetwork.gtp.GtpUserX2;
-   import simu5g.corenetwork.trafficFlowFilter.TrafficFlowFilter;
-
-
-   import simu5g.corenetwork.statsCollector.StatsCollector; 
+##inet>queueing>queue>packetqueue.ned
+queueing time
+packetsent 
+packetreceived
+packet pulled 
+packet pushed
