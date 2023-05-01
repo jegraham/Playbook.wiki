@@ -37,8 +37,8 @@
 | Position X        |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Position Y        |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Direction         |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
-| Acceleration      |                     |                     |                    | :heavy_check_mark: |
-| Velocity          |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
+| Acceleration      |                     |                     | :heavy_check_mark: | :heavy_check_mark: |
+| Velocity/Speed    |                     | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Vehicle Width     |                     |                     |                    |                    |
 | Vehicle Length    |                     |                     |                    |                    |
 | Broadcast Radius  |                     |                     |                    |                    |
@@ -48,8 +48,8 @@
 | RSSI              |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Car Table         |                     | :heavy_check_mark:  | :heavy_check_mark: |                    |
 | Density(#vehicles)|                     | :heavy_check_mark:  |                    |                    |                 
-|                   |                     |                     |                    |                    |
-|                   |                     |                     |                    |                    |
+| Signal-to-Noise UL|                     | :heavy_check_mark:  |                    |                    |
+| Signal-to-Noise DL|                     | :heavy_check_mark:  |                    |                    |
 |                   |                     |                     |                    |                    |
 |                   |                     |                     |                    |                    |
 
